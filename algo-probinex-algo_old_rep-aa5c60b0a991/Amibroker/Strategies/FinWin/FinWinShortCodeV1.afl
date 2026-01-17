@@ -1,0 +1,50 @@
+//////////////////////////////////////////////
+/// FinWinV1 - SHORT
+//////////////////////////////////////////////
+
+// Norgate data functions
+#include_once "Formulas\Norgate Data\Norgate Data Functions.afl"
+
+// Initial strategy settings
+indexconst="$RUA"; // $SPX, $RUA
+//indexconst="$SPX"; // $SPX, $RUA
+accountValue = 100000;
+maxPositions = 5;
+
+// Amibroker settings
+SetTradeDelays(0, 0, 0, 0);
+//SetOption("AllowSameBarExit", False);
+SetOption("AllowSameBarExit", True);
+SetOption("InitialEquity", accountValue);
+SetOption("MaxOpenPositions", maxPositions);
+SetOption("AccountMargin", 100);
+SetPositionSize(20000, spsValue); // Fixed USD position 100k/5k=20k
+//SetPositionSize(5, spsPercentOfEquity);
+
+// Previous day ATR and ROC
+prevAtr = Ref(ATR(5), -1);
+prevROC = Ref(ROC(C, 1, False), -1);
+
+// Rank by previous day ROC (biggest change rules)
+score = prevROC;
+
+// TOP GAINERS
+PositionScore = score;
+
+// Trade conditions
+Short = C > 20
+	AND NorgateIndexConstituentTimeSeries(indexconst)
+	AND O + prevAtr < H
+	AND prevROC > 10
+	AND Ref(MA(V, 10), -1) > 500000;
+
+Cover = 1;
+
+ShortPrice = O + prevAtr;
+CoverPrice = C;
+
+// EXPLORER
+Filter=Short;
+AddColumn(prevROC, "prevROC");
+AddColumn(score, "score");
+AddColumn(prevAtr, "prevATR");

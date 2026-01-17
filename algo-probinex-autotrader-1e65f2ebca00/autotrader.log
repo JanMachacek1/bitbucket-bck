@@ -1,0 +1,749 @@
+2021-06-21 16:00:07: MPL - Nove signaly: ['BIIB', 'OOMA', 'IDT', 'MRNA', 'AMSWA', 'TRGP', 'HEAR', 'CLF', 'CYH', 'LLY', 'SFM', 'HA', 'GTY', 'STAG', 'CUBI', 'THC', 'ESI', 'GMRE', 'DLTH', 'BGCP', 'EARN', 'AVO', 'OPY']
+2021-06-21 16:00:10: MPL - Ucet EUR - prideleny kapital (%): 196391.3 USD
+2021-06-21 16:00:12: MPL - Otevrene 0 pozice: []
+2021-06-21 16:00:12: MPL - Po prodejich otevrene 0 pozice: []
+2021-06-21 16:00:12: MPL - Pocet volnych pozic: 15/15
+2021-06-21 16:00:12: MPL - Tickery pro vstup: ['BIIB', 'OOMA', 'IDT', 'MRNA', 'AMSWA', 'TRGP', 'HEAR', 'CLF', 'CYH', 'LLY', 'SFM', 'HA', 'GTY', 'STAG', 'CUBI', 'THC', 'ESI', 'GMRE', 'DLTH', 'BGCP', 'EARN', 'AVO', 'OPY']
+2021-06-21 16:00:34: MPL - PermID 1418684397, BIIB BUY DAY LMT 35.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684398, BIIB SELL GTC STP 35.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684399, OOMA BUY DAY LMT 631.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684400, OOMA SELL GTC STP 631.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684401, IDT BUY DAY LMT 398.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684402, IDT SELL GTC STP 398.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684403, MRNA BUY DAY LMT 68.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684404, MRNA SELL GTC STP 68.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684405, AMSWA BUY DAY LMT 587.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684406, AMSWA SELL GTC STP 587.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684407, TRGP BUY DAY LMT 306.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684408, TRGP SELL GTC STP 306.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684409, HEAR BUY DAY LMT 416.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684410, HEAR SELL GTC STP 416.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684411, CLF BUY DAY LMT 692.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684412, CLF SELL GTC STP 692.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684413, CYH BUY DAY LMT 926.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684414, CYH SELL GTC STP 926.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684415, LLY BUY DAY LMT 61.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684416, LLY SELL GTC STP 61.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684417, SFM BUY DAY LMT 485.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684418, SFM SELL GTC STP 485.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684419, HA BUY DAY LMT 509.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684420, HA SELL GTC STP 509.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684421, GTY BUY DAY LMT 408.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684422, GTY SELL GTC STP 408.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684423, STAG BUY DAY LMT 349.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684424, STAG SELL GTC STP 349.0, PreSubmitted
+2021-06-21 16:00:34: MPL - PermID 1418684425, CUBI BUY DAY LMT 362.0, Submitted
+2021-06-21 16:00:34: MPL - PermID 1418684426, CUBI SELL GTC STP 362.0, PreSubmitted
+2021-06-21 16:00:41: IDR - Nove signaly: ['ATHA', 'ACRE', 'TBBK', 'UIS', 'TEN', 'CVET', 'REGI', 'NPTN', 'MGNI', 'BBBY']
+2021-06-21 16:00:42: IDR - Ucet EUR - prideleny kapital (%): 196383.88 USD
+2021-06-21 16:00:44: IDR - Otevrene 0 pozice: []
+2021-06-21 16:00:45: IDR - Po prodejich otevrene 0 pozice: []
+2021-06-21 16:00:45: IDR - Pocet volnych pozic: 10/10
+2021-06-21 16:00:45: IDR - Tickery pro vstup: ['ATHA', 'ACRE', 'TBBK', 'UIS', 'TEN', 'CVET', 'REGI', 'NPTN', 'MGNI', 'BBBY']
+2021-06-21 16:00:59: IDR - PermID 1418684707, ATHA BUY DAY LMT 2275.0, Submitted
+2021-06-21 16:00:59: IDR - PermID 1418684708, ACRE BUY DAY LMT 1402.0, Submitted
+2021-06-21 16:00:59: IDR - PermID 1418684709, TBBK BUY DAY LMT 912.0, Submitted
+2021-06-21 16:00:59: IDR - PermID 1418684710, UIS BUY DAY LMT 851.0, Submitted
+2021-06-21 16:00:59: IDR - PermID 1418684711, TEN BUY DAY LMT 1058.0, Submitted
+2021-06-21 16:00:59: IDR - PermID 1418684712, CVET BUY DAY LMT 807.0, Submitted
+2021-06-21 16:00:59: IDR - PermID 1418684713, REGI BUY DAY LMT 331.0, Submitted
+2021-06-21 16:00:59: IDR - PermID 1418684714, NPTN BUY DAY LMT 2045.0, Submitted
+2021-06-21 16:00:59: IDR - PermID 1418684715, MGNI BUY DAY LMT 710.0, Submitted
+2021-06-21 16:00:59: IDR - PermID 1418684716, BBBY BUY DAY LMT 792.0, Submitted
+2021-06-21 16:00:59: AOS - Konec pripravy prikazu
+2021-06-21 21:58:02: MPL - Nove signaly: ['BIIB', 'OOMA', 'IDT', 'MRNA', 'AMSWA', 'TRGP', 'HEAR', 'CLF', 'CYH', 'LLY', 'SFM', 'HA', 'GTY', 'STAG', 'CUBI', 'THC', 'ESI', 'GMRE', 'DLTH', 'BGCP', 'EARN', 'AVO', 'OPY']
+2021-06-21 21:58:03: MPL - Ucet EUR - prideleny kapital (%): 196415.18 USD
+2021-06-21 21:58:05: MPL - Otevrene 0 pozice: []
+2021-06-21 21:58:05: MPL - Vystupni signaly: []
+2021-06-21 21:58:06: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-21 21:58:06: IDR - Nove signaly: ['ATHA', 'ACRE', 'TBBK', 'UIS', 'TEN', 'CVET', 'REGI', 'NPTN', 'MGNI', 'BBBY']
+2021-06-21 21:58:06: IDR - Ucet EUR - prideleny kapital (%): 196405.28 USD
+2021-06-21 21:58:08: IDR - Otevrene 0 pozice: []
+2021-06-21 21:58:09: IDR - Vystupni signaly: []
+2021-06-21 21:58:09: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-21 21:58:09: AOS - Konec pripravy prikazu
+2021-06-22 15:30:15: MPL - Nove signaly: ['OOMA', 'CLF', 'AMSWA', 'HEAR', 'GTY', 'BGCP', 'ADTN', 'TWNK', 'OPY', 'EARN', 'ESI']
+2021-06-22 15:30:16: MPL - Ucet EUR - prideleny kapital (%): 196030.74 USD
+2021-06-22 15:30:18: MPL - Otevrene 0 pozice: []
+2021-06-22 15:30:18: MPL - Po prodejich otevrene 0 pozice: []
+2021-06-22 15:30:18: MPL - Pocet volnych pozic: 15/15
+2021-06-22 15:30:18: MPL - Tickery pro vstup: ['OOMA', 'CLF', 'AMSWA', 'HEAR', 'GTY', 'BGCP', 'ADTN', 'TWNK', 'OPY', 'EARN', 'ESI']
+2021-06-22 15:30:35: MPL - PermID 1717445549, OOMA BUY DAY LMT 635.0, Submitted
+2021-06-22 15:30:35: MPL - PermID 1717445551, OOMA SELL GTC STP 635.0, PreSubmitted
+2021-06-22 15:30:36: MPL - PermID 1717445553, CLF BUY DAY LMT 664.0, Submitted
+2021-06-22 15:30:36: MPL - PermID 1717445554, CLF SELL GTC STP 664.0, PreSubmitted
+2021-06-22 15:30:36: MPL - PermID 1717445556, AMSWA BUY DAY LMT 597.0, Submitted
+2021-06-22 15:30:36: MPL - PermID 1717445557, AMSWA SELL GTC STP 597.0, PreSubmitted
+2021-06-22 15:30:36: MPL - PermID 1717445559, HEAR BUY DAY LMT 410.0, Submitted
+2021-06-22 15:30:36: MPL - PermID 1717445560, HEAR SELL GTC STP 410.0, PreSubmitted
+2021-06-22 15:30:36: MPL - PermID 1717445562, GTY BUY DAY LMT 404.0, Submitted
+2021-06-22 15:30:36: MPL - PermID 1717445563, GTY SELL GTC STP 404.0, PreSubmitted
+2021-06-22 15:30:36: MPL - PermID 1717445564, BGCP BUY DAY LMT 2354.0, Submitted
+2021-06-22 15:30:36: MPL - PermID 1717445565, BGCP SELL GTC STP 2354.0, PreSubmitted
+2021-06-22 15:30:36: MPL - PermID 1717445566, ADTN BUY DAY LMT 654.0, Submitted
+2021-06-22 15:30:36: MPL - PermID 1717445567, ADTN SELL GTC STP 654.0, PreSubmitted
+2021-06-22 15:30:36: MPL - PermID 1717445568, TWNK BUY DAY LMT 816.0, Submitted
+2021-06-22 15:30:36: MPL - PermID 1717445569, TWNK SELL GTC STP 816.0, PreSubmitted
+2021-06-22 15:30:36: MPL - PermID 0, OPY BUY DAY LMT 270.0, PendingSubmit
+2021-06-22 15:30:36: MPL - PermID 1717445571, OPY SELL GTC STP 270.0, PreSubmitted
+2021-06-22 15:30:37: MPL - PermID 1717445572, EARN BUY DAY LMT 1043.0, Submitted
+2021-06-22 15:30:37: MPL - PermID 1717445573, EARN SELL GTC STP 1043.0, PreSubmitted
+2021-06-22 15:30:37: MPL - PermID 0, ESI BUY DAY LMT 570.0, PendingSubmit
+2021-06-22 15:30:37: MPL - PermID 1717445575, ESI SELL GTC STP 570.0, PreSubmitted
+2021-06-22 15:31:18: IDR - Nove signaly: ['VERI', 'MSTR', 'SANA', 'SNDX', 'ARCT', 'GME', 'AMC', 'OTRK', 'KNSA', 'TVTX']
+2021-06-22 15:31:19: IDR - Ucet EUR - prideleny kapital (%): 195933.4 USD
+2021-06-22 15:31:21: IDR - Otevrene 0 pozice: []
+2021-06-22 15:31:22: IDR - Po prodejich otevrene 0 pozice: []
+2021-06-22 15:31:22: IDR - Pocet volnych pozic: 10/10
+2021-06-22 15:31:22: IDR - Tickery pro vstup: ['VERI', 'MSTR', 'SANA', 'SNDX', 'ARCT', 'GME', 'AMC', 'OTRK', 'KNSA', 'TVTX']
+2021-06-22 15:31:36: IDR - PermID 1717445668, VERI BUY DAY LMT 1022.0, Submitted
+2021-06-22 15:31:36: IDR - PermID 1717445669, MSTR BUY DAY LMT 39.0, Submitted
+2021-06-22 15:31:36: IDR - PermID 1717445670, SANA BUY DAY LMT 1054.0, Submitted
+2021-06-22 15:31:36: IDR - PermID 1717445671, SNDX BUY DAY LMT 1179.0, Submitted
+2021-06-22 15:31:36: IDR - PermID 1717445672, ARCT BUY DAY LMT 647.0, Submitted
+2021-06-22 15:31:36: IDR - PermID 1717445673, GME BUY DAY LMT 101.0, Submitted
+2021-06-22 15:31:36: IDR - PermID 1717445674, AMC BUY DAY LMT 440.0, Submitted
+2021-06-22 15:31:36: IDR - PermID 1717445675, OTRK BUY DAY LMT 637.0, Submitted
+2021-06-22 15:31:36: IDR - PermID 1717445676, KNSA BUY DAY LMT 1465.0, Submitted
+2021-06-22 15:31:37: IDR - PermID 1717445677, TVTX BUY DAY LMT 1377.0, Submitted
+2021-06-22 15:31:37: AOS - Konec pripravy prikazu
+2021-06-22 21:58:03: MPL - Nove signaly: ['OOMA', 'CLF', 'AMSWA', 'HEAR', 'GTY', 'BGCP', 'ADTN', 'TWNK', 'OPY', 'EARN', 'ESI']
+2021-06-22 21:58:04: MPL - Ucet EUR - prideleny kapital (%): 195922.4 USD
+2021-06-22 21:58:05: MPL - Otevrene 2 pozice: ['EARN', 'HEAR']
+2021-06-22 21:58:07: MPL - Test vystupu EARN (False) - close:12.51(IB), PASL:12.05, MaxHigh:13.92
+2021-06-22 21:58:08: MPL - Test vystupu HEAR (False) - close:31.59(IB), PASL:29.55, MaxHigh:38.7
+2021-06-22 21:58:08: MPL - Vystupni signaly: []
+2021-06-22 21:58:08: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-22 21:58:08: IDR - Nove signaly: ['VERI', 'MSTR', 'SANA', 'SNDX', 'ARCT', 'GME', 'AMC', 'OTRK', 'KNSA', 'TVTX']
+2021-06-22 21:58:09: IDR - Ucet EUR - prideleny kapital (%): 195933.88 USD
+2021-06-22 21:58:10: IDR - Otevrene 0 pozice: []
+2021-06-22 21:58:11: IDR - Vystupni signaly: []
+2021-06-22 21:58:11: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-22 21:58:11: AOS - Konec pripravy prikazu
+2021-06-23 15:30:14: MPL - Nove signaly: ['OOMA', 'CLF', 'AMSWA', 'BNL', 'BGCP', 'GTY', 'GMRE', 'TWNK']
+2021-06-23 15:30:16: MPL - Ucet EUR - prideleny kapital (%): 195688.76 USD
+2021-06-23 15:30:18: MPL - Otevrene 2 pozice: ['EARN', 'HEAR']
+2021-06-23 15:30:19: MPL - Po prodejich otevrene 2 pozice: ['EARN', 'HEAR']
+2021-06-23 15:30:19: MPL - Pocet volnych pozic: 13/15
+2021-06-23 15:30:19: MPL - Tickery pro vstup: ['OOMA', 'CLF', 'AMSWA', 'BNL', 'BGCP', 'GTY', 'GMRE', 'TWNK']
+2021-06-23 15:30:30: MPL - PermID 265083702, OOMA BUY DAY LMT 642.0, Submitted
+2021-06-23 15:30:30: MPL - PermID 265083703, OOMA SELL GTC STP 642.0, PreSubmitted
+2021-06-23 15:30:31: MPL - PermID 265083704, CLF BUY DAY LMT 658.0, Submitted
+2021-06-23 15:30:31: MPL - PermID 265083705, CLF SELL GTC STP 658.0, PreSubmitted
+2021-06-23 15:30:31: MPL - PermID 265083707, AMSWA BUY DAY LMT 606.0, Submitted
+2021-06-23 15:30:31: MPL - PermID 265083708, AMSWA SELL GTC STP 606.0, PreSubmitted
+2021-06-23 15:30:31: MPL - PermID 265083709, BNL BUY DAY LMT 568.0, Submitted
+2021-06-23 15:30:31: MPL - PermID 265083710, BNL SELL GTC STP 568.0, PreSubmitted
+2021-06-23 15:30:31: MPL - PermID 265083711, BGCP BUY DAY LMT 2346.0, Submitted
+2021-06-23 15:30:31: MPL - PermID 265083712, BGCP SELL GTC STP 2346.0, PreSubmitted
+2021-06-23 15:30:31: MPL - PermID 265083713, GTY BUY DAY LMT 406.0, Submitted
+2021-06-23 15:30:31: MPL - PermID 265083714, GTY SELL GTC STP 406.0, PreSubmitted
+2021-06-23 15:30:31: MPL - PermID 265083715, GMRE BUY DAY LMT 873.0, Submitted
+2021-06-23 15:30:31: MPL - PermID 265083716, GMRE SELL GTC STP 873.0, PreSubmitted
+2021-06-23 15:30:31: MPL - PermID 265083717, TWNK BUY DAY LMT 816.0, Submitted
+2021-06-23 15:30:31: MPL - PermID 265083718, TWNK SELL GTC STP 816.0, PreSubmitted
+2021-06-23 15:30:40: IDR - Nove signaly: ['SAVA', 'PRTA', 'AGIO', 'ITOS', 'KDNY', 'LOVE', 'ARVN', 'FOCS', 'SUMO', 'AVXL']
+2021-06-23 15:30:41: IDR - Ucet EUR - prideleny kapital (%): 195720.04 USD
+2021-06-23 15:30:43: IDR - Otevrene 0 pozice: []
+2021-06-23 15:30:43: IDR - Po prodejich otevrene 0 pozice: []
+2021-06-23 15:30:43: IDR - Pocet volnych pozic: 10/10
+2021-06-23 15:30:43: IDR - Tickery pro vstup: ['SAVA', 'PRTA', 'AGIO', 'ITOS', 'KDNY', 'LOVE', 'ARVN', 'FOCS', 'SUMO', 'AVXL']
+2021-06-23 15:30:58: IDR - PermID 265083719, SAVA BUY DAY LMT 276.0, Submitted
+2021-06-23 15:30:58: IDR - PermID 265083720, PRTA BUY DAY LMT 482.0, Submitted
+2021-06-23 15:30:58: IDR - PermID 265083721, AGIO BUY DAY LMT 360.0, Submitted
+2021-06-23 15:30:58: IDR - PermID 265083722, ITOS BUY DAY LMT 957.0, Submitted
+2021-06-23 15:30:58: IDR - PermID 265083723, KDNY BUY DAY LMT 1472.0, Submitted
+2021-06-23 15:30:58: IDR - PermID 265083724, LOVE BUY DAY LMT 304.0, Submitted
+2021-06-23 15:30:58: IDR - PermID 265083725, ARVN BUY DAY LMT 278.0, Submitted
+2021-06-23 15:30:59: IDR - PermID 265083726, FOCS BUY DAY LMT 393.0, Submitted
+2021-06-23 15:30:59: IDR - PermID 265083727, SUMO BUY DAY LMT 1015.0, Submitted
+2021-06-23 15:30:59: IDR - PermID 265083728, AVXL BUY DAY LMT 927.0, Submitted
+2021-06-23 15:30:59: AOS - Konec pripravy prikazu
+2021-06-23 21:58:03: MPL - Nove signaly: ['OOMA', 'CLF', 'AMSWA', 'BNL', 'BGCP', 'GTY', 'GMRE', 'TWNK']
+2021-06-23 21:58:04: MPL - Ucet EUR - prideleny kapital (%): 195706.24 USD
+2021-06-23 21:58:06: MPL - Otevrene 4 pozice: ['EARN', 'GMRE', 'GTY', 'HEAR']
+2021-06-23 21:58:07: MPL - Test vystupu EARN (False) - close:12.56(IB), PASL:12.05, MaxHigh:13.92
+2021-06-23 21:58:09: MPL - Test vystupu GMRE (False) - close:14.905(IB), PASL:14.59, MaxHigh:15.98
+2021-06-23 21:58:10: MPL - Test vystupu GTY (False) - close:31.79(IB), PASL:31.34, MaxHigh:34.21
+2021-06-23 21:58:11: MPL - Test vystupu HEAR (False) - close:31.61(IB), PASL:29.55, MaxHigh:38.7
+2021-06-23 21:58:11: MPL - Vystupni signaly: []
+2021-06-23 21:58:11: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-23 21:58:11: IDR - Nove signaly: ['SAVA', 'PRTA', 'AGIO', 'ITOS', 'KDNY', 'LOVE', 'ARVN', 'FOCS', 'SUMO', 'AVXL']
+2021-06-23 21:58:12: IDR - Ucet EUR - prideleny kapital (%): 195719.36 USD
+2021-06-23 21:58:13: IDR - Otevrene 0 pozice: []
+2021-06-23 21:58:14: IDR - Vystupni signaly: []
+2021-06-23 21:58:14: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-23 21:58:14: AOS - Konec pripravy prikazu
+2021-06-24 15:30:13: MPL - Nove signaly: ['OOMA', 'BGCP', 'BNL', 'STAG', 'SFM', 'GTY', 'GMRE', 'EARN']
+2021-06-24 15:30:15: MPL - Ucet EUR - prideleny kapital (%): 195132.24 USD
+2021-06-24 15:30:17: MPL - Otevrene 4 pozice: ['EARN', 'GMRE', 'GTY', 'HEAR']
+2021-06-24 15:30:17: MPL - Po prodejich otevrene 4 pozice: ['EARN', 'GMRE', 'GTY', 'HEAR']
+2021-06-24 15:30:17: MPL - Pocet volnych pozic: 11/15
+2021-06-24 15:30:17: MPL - Tickery pro vstup: ['OOMA', 'BGCP', 'BNL', 'STAG', 'SFM']
+2021-06-24 15:30:25: MPL - PermID 1007385205, OOMA BUY DAY LMT 637.0, Submitted
+2021-06-24 15:30:25: MPL - PermID 1007385206, OOMA SELL GTC STP 637.0, PreSubmitted
+2021-06-24 15:30:25: MPL - PermID 1007385208, BGCP BUY DAY LMT 2327.0, Submitted
+2021-06-24 15:30:25: MPL - PermID 1007385209, BGCP SELL GTC STP 2327.0, PreSubmitted
+2021-06-24 15:30:25: MPL - PermID 1007385211, BNL BUY DAY LMT 558.0, Filled
+2021-06-24 15:30:25: MPL - PermID 1007385212, BNL SELL GTC STP 558.0, PreSubmitted
+2021-06-24 15:30:25: MPL - PermID 0, STAG BUY DAY LMT 346.0, PendingSubmit
+2021-06-24 15:30:25: MPL - PermID 1007385215, STAG SELL GTC STP 346.0, PreSubmitted
+2021-06-24 15:30:25: MPL - PermID 0, SFM BUY DAY LMT 493.0, PendingSubmit
+2021-06-24 15:30:26: MPL - PermID 1007385218, SFM SELL GTC STP 493.0, PreSubmitted
+2021-06-24 15:30:33: IDR - Nove signaly: ['PDCO', 'NOV', 'OMI', 'ADT', 'MRVI', 'MRNA', 'SFIX']
+2021-06-24 15:30:34: IDR - Ucet EUR - prideleny kapital (%): 194950.4 USD
+2021-06-24 15:30:35: IDR - Otevrene 0 pozice: []
+2021-06-24 15:30:36: IDR - Po prodejich otevrene 0 pozice: []
+2021-06-24 15:30:36: IDR - Pocet volnych pozic: 10/10
+2021-06-24 15:30:36: IDR - Tickery pro vstup: ['PDCO', 'NOV', 'OMI', 'ADT', 'MRVI', 'MRNA', 'SFIX']
+2021-06-24 15:30:46: IDR - PermID 1007385220, PDCO BUY DAY LMT 668.0, Submitted
+2021-06-24 15:30:46: IDR - PermID 1007385221, NOV BUY DAY LMT 1376.0, Submitted
+2021-06-24 15:30:46: IDR - PermID 1007385222, OMI BUY DAY LMT 487.0, Submitted
+2021-06-24 15:30:46: IDR - PermID 1007385223, ADT BUY DAY LMT 1876.0, Submitted
+2021-06-24 15:30:46: IDR - PermID 1007385224, MRVI BUY DAY LMT 472.0, Submitted
+2021-06-24 15:30:46: IDR - PermID 1007385225, MRNA BUY DAY LMT 96.0, Submitted
+2021-06-24 15:30:46: IDR - PermID 1007385226, SFIX BUY DAY LMT 342.0, Submitted
+2021-06-24 15:30:47: AOS - Konec pripravy prikazu
+2021-06-24 21:58:03: MPL - Nove signaly: ['OOMA', 'BGCP', 'BNL', 'STAG', 'SFM', 'GTY', 'GMRE', 'EARN']
+2021-06-24 21:58:03: MPL - Ucet EUR - prideleny kapital (%): 194821.14 USD
+2021-06-24 21:58:05: MPL - Otevrene 7 pozice: ['BNL', 'EARN', 'GMRE', 'GTY', 'HEAR', 'SFM', 'STAG']
+2021-06-24 21:58:07: MPL - Test vystupu BNL (False) - close:23.48(IB), PASL:21.98, MaxHigh:26.85
+2021-06-24 21:58:09: MPL - Test vystupu EARN (False) - close:12.63(IB), PASL:12.05, MaxHigh:13.92
+2021-06-24 21:58:10: MPL - Test vystupu GMRE (False) - close:14.905(IB), PASL:14.59, MaxHigh:15.98
+2021-06-24 21:58:11: MPL - Test vystupu GTY (False) - close:31.68(IB), PASL:31.34, MaxHigh:34.21
+2021-06-24 21:58:12: MPL - Test vystupu HEAR (False) - close:32.58(IB), PASL:29.55, MaxHigh:38.7
+2021-06-24 21:58:13: MPL - Test vystupu SFM (False) - close:26.32(IB), PASL:25.39, MaxHigh:29.35
+2021-06-24 21:58:14: MPL - Test vystupu STAG (False) - close:37.73(IB), PASL:36.91, MaxHigh:39.66
+2021-06-24 21:58:14: MPL - Vystupni signaly: []
+2021-06-24 21:58:14: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-24 21:58:14: IDR - Nove signaly: ['PDCO', 'NOV', 'OMI', 'ADT', 'MRVI', 'MRNA', 'SFIX']
+2021-06-24 21:58:15: IDR - Ucet EUR - prideleny kapital (%): 194838.28 USD
+2021-06-24 21:58:17: IDR - Otevrene 0 pozice: []
+2021-06-24 21:58:17: IDR - Vystupni signaly: []
+2021-06-24 21:58:17: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-24 21:58:17: AOS - Konec pripravy prikazu
+2021-06-25 15:30:13: MPL - Nove signaly: ['OOMA', 'CCRN', 'BNL', 'STAG', 'GMRE', 'EARN', 'GTY']
+2021-06-25 15:30:16: MPL - Ucet EUR - prideleny kapital (%): 195673.18 USD
+2021-06-25 15:30:18: MPL - Otevrene 7 pozice: ['BNL', 'EARN', 'GMRE', 'GTY', 'HEAR', 'SFM', 'STAG']
+2021-06-25 15:30:19: MPL - Po prodejich otevrene 7 pozice: ['BNL', 'EARN', 'GMRE', 'GTY', 'HEAR', 'SFM', 'STAG']
+2021-06-25 15:30:19: MPL - Pocet volnych pozic: 8/15
+2021-06-25 15:30:19: MPL - Tickery pro vstup: ['OOMA', 'CCRN']
+2021-06-25 15:30:21: MPL - PermID 1737817337, OOMA BUY DAY LMT 638.0, Submitted
+2021-06-25 15:30:21: MPL - PermID 1737817338, OOMA SELL GTC STP 638.0, PreSubmitted
+2021-06-25 15:30:21: MPL - PermID 0, CCRN BUY DAY LMT 790.0, PendingSubmit
+2021-06-25 15:30:22: MPL - PermID 1737817341, CCRN SELL GTC STP 790.0, PreSubmitted
+2021-06-25 15:30:38: IDR - Nove signaly: ['RAD', 'KBH', 'TALO', 'NOVA', 'BIIB', 'RUN', 'SABR', 'OEC']
+2021-06-25 15:30:38: IDR - Ucet EUR - prideleny kapital (%): 195504.64 USD
+2021-06-25 15:30:40: IDR - Otevrene 0 pozice: []
+2021-06-25 15:30:41: IDR - Po prodejich otevrene 0 pozice: []
+2021-06-25 15:30:41: IDR - Pocet volnych pozic: 10/10
+2021-06-25 15:30:41: IDR - Tickery pro vstup: ['RAD', 'KBH', 'TALO', 'NOVA', 'BIIB', 'RUN', 'SABR', 'OEC']
+2021-06-25 15:30:52: IDR - PermID 1737817346, RAD BUY DAY LMT 1266.0, Submitted
+2021-06-25 15:30:52: IDR - PermID 1737817347, KBH BUY DAY LMT 502.0, Submitted
+2021-06-25 15:30:52: IDR - PermID 1737817348, TALO BUY DAY LMT 1175.0, Submitted
+2021-06-25 15:30:52: IDR - PermID 1737817349, NOVA BUY DAY LMT 575.0, PreSubmitted
+2021-06-25 15:30:52: IDR - PermID 1737817350, BIIB BUY DAY LMT 59.0, Submitted
+2021-06-25 15:30:53: IDR - PermID 1737817351, RUN BUY DAY LMT 391.0, Submitted
+2021-06-25 15:30:53: IDR - PermID 1737817352, SABR BUY DAY LMT 1530.0, Submitted
+2021-06-25 15:30:53: IDR - PermID 1737817353, OEC BUY DAY LMT 1087.0, Submitted
+2021-06-25 15:30:53: AOS - Konec pripravy prikazu
+2021-06-25 21:58:03: MPL - Nove signaly: ['OOMA', 'CCRN', 'BNL', 'STAG', 'GMRE', 'EARN', 'GTY']
+2021-06-25 21:58:04: MPL - Ucet EUR - prideleny kapital (%): 195473.02 USD
+2021-06-25 21:58:05: MPL - Otevrene 7 pozice: ['BNL', 'EARN', 'GMRE', 'GTY', 'HEAR', 'SFM', 'STAG']
+2021-06-25 21:58:07: MPL - Test vystupu BNL (False) - close:23.38(IB), PASL:21.98, MaxHigh:26.85
+2021-06-25 21:58:09: MPL - Test vystupu EARN (False) - close:12.53(IB), PASL:12.05, MaxHigh:13.92
+2021-06-25 21:58:10: MPL - Test vystupu GMRE (False) - close:15.05(IB), PASL:14.59, MaxHigh:15.98
+2021-06-25 21:58:11: MPL - Test vystupu GTY (False) - close:31.44(IB), PASL:31.34, MaxHigh:34.21
+2021-06-25 21:58:12: MPL - Test vystupu HEAR (False) - close:31.88(IB), PASL:29.55, MaxHigh:38.7
+2021-06-25 21:58:13: MPL - Test vystupu SFM (False) - close:26.36(IB), PASL:25.38, MaxHigh:29.35
+2021-06-25 21:58:18: MPL - Test vystupu STAG (False) - close:38.13(IB), PASL:36.91, MaxHigh:39.66
+2021-06-25 21:58:18: MPL - Vystupni signaly: []
+2021-06-25 21:58:18: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-25 21:58:18: IDR - Nove signaly: ['RAD', 'KBH', 'TALO', 'NOVA', 'BIIB', 'RUN', 'SABR', 'OEC']
+2021-06-25 21:58:19: IDR - Ucet EUR - prideleny kapital (%): 195478.74 USD
+2021-06-25 21:58:21: IDR - Otevrene 0 pozice: []
+2021-06-25 21:58:21: IDR - Vystupni signaly: []
+2021-06-25 21:58:21: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-25 21:58:21: AOS - Konec pripravy prikazu
+2021-06-28 15:30:13: MPL - Nove signaly: ['HYRE', 'SKIN', 'NAPA', 'NESR', 'CCRN', 'BNL', 'RXDX', 'AGL', 'STAG', 'BSY', 'GMRE', 'INVE']
+2021-06-28 15:30:15: MPL - Ucet EUR - prideleny kapital (%): 195222.86 USD
+2021-06-28 15:30:16: MPL - Otevrene 7 pozice: ['BNL', 'EARN', 'GMRE', 'GTY', 'HEAR', 'SFM', 'STAG']
+2021-06-28 15:30:17: MPL - Po prodejich otevrene 7 pozice: ['BNL', 'EARN', 'GMRE', 'GTY', 'HEAR', 'SFM', 'STAG']
+2021-06-28 15:30:17: MPL - Pocet volnych pozic: 8/15
+2021-06-28 15:30:17: MPL - Tickery pro vstup: ['HYRE', 'SKIN', 'NAPA', 'NESR', 'CCRN', 'RXDX', 'AGL', 'BSY', 'INVE']
+2021-06-28 15:30:32: MPL - PermID 135900119, HYRE BUY DAY LMT 687.0, Submitted
+2021-06-28 15:30:32: MPL - PermID 135900120, HYRE SELL GTC STP 687.0, PreSubmitted
+2021-06-28 15:30:32: MPL - PermID 135900122, SKIN BUY DAY LMT 764.0, Submitted
+2021-06-28 15:30:32: MPL - PermID 135900123, SKIN SELL GTC STP 764.0, PreSubmitted
+2021-06-28 15:30:32: MPL - PermID 135900125, NAPA BUY DAY LMT 615.0, Submitted
+2021-06-28 15:30:32: MPL - PermID 135900126, NAPA SELL GTC STP 615.0, PreSubmitted
+2021-06-28 15:30:32: MPL - PermID 135900128, NESR BUY DAY LMT 912.0, Submitted
+2021-06-28 15:30:33: MPL - PermID 135900129, NESR SELL GTC STP 912.0, PreSubmitted
+2021-06-28 15:30:33: MPL - PermID 135900131, CCRN BUY DAY LMT 794.0, Submitted
+2021-06-28 15:30:33: MPL - PermID 135900132, CCRN SELL GTC STP 794.0, PreSubmitted
+2021-06-28 15:30:33: MPL - PermID 135900133, RXDX BUY DAY LMT 658.0, Submitted
+2021-06-28 15:30:33: MPL - PermID 135900134, RXDX SELL GTC STP 658.0, PreSubmitted
+2021-06-28 15:30:33: MPL - PermID 135900135, AGL BUY DAY LMT 345.0, Submitted
+2021-06-28 15:30:33: MPL - PermID 135900136, AGL SELL GTC STP 345.0, PreSubmitted
+2021-06-28 15:30:33: MPL - PermID 0, BSY BUY DAY LMT 219.0, PendingSubmit
+2021-06-28 15:30:33: MPL - PermID 135900138, BSY SELL GTC STP 219.0, PreSubmitted
+2021-06-28 15:30:47: IDR - Nove signaly: ['TBPH', 'VIR', 'GATO', 'DM', 'AGTI', 'PUMP', 'SANA', 'CTLP', 'BTRS', 'ATI']
+2021-06-28 15:30:48: IDR - Ucet EUR - prideleny kapital (%): 195113.14 USD
+2021-06-28 15:30:50: IDR - Otevrene 0 pozice: []
+2021-06-28 15:30:50: IDR - Po prodejich otevrene 0 pozice: []
+2021-06-28 15:30:50: IDR - Pocet volnych pozic: 10/10
+2021-06-28 15:30:50: IDR - Tickery pro vstup: ['TBPH', 'VIR', 'GATO', 'DM', 'AGTI', 'PUMP', 'SANA', 'CTLP', 'BTRS', 'ATI']
+2021-06-28 15:31:05: IDR - PermID 135900139, TBPH BUY DAY LMT 1314.0, Submitted
+2021-06-28 15:31:05: IDR - PermID 135900140, VIR BUY DAY LMT 451.0, Submitted
+2021-06-28 15:31:05: IDR - PermID 135900141, GATO BUY DAY LMT 1195.0, Submitted
+2021-06-28 15:31:05: IDR - PermID 135900142, DM BUY DAY LMT 1679.0, Submitted
+2021-06-28 15:31:05: IDR - PermID 135900143, AGTI BUY DAY LMT 999.0, Submitted
+2021-06-28 15:31:05: IDR - PermID 135900144, PUMP BUY DAY LMT 2034.0, Submitted
+2021-06-28 15:31:05: IDR - PermID 135900145, SANA BUY DAY LMT 1079.0, Submitted
+2021-06-28 15:31:05: IDR - PermID 135900146, CTLP BUY DAY LMT 1734.0, Submitted
+2021-06-28 15:31:05: IDR - PermID 135900147, BTRS BUY DAY LMT 1471.0, Submitted
+2021-06-28 15:31:05: IDR - PermID 135900148, ATI BUY DAY LMT 970.0, Submitted
+2021-06-28 15:31:05: AOS - Konec pripravy prikazu
+2021-06-28 21:58:03: MPL - Nove signaly: ['HYRE', 'SKIN', 'NAPA', 'NESR', 'CCRN', 'BNL', 'RXDX', 'AGL', 'STAG', 'BSY', 'GMRE', 'INVE']
+2021-06-28 21:58:04: MPL - Ucet EUR - prideleny kapital (%): 195127.46 USD
+2021-06-28 21:58:06: MPL - Otevrene 8 pozice: ['BNL', 'CCRN', 'EARN', 'GMRE', 'GTY', 'HEAR', 'SFM', 'STAG']
+2021-06-28 21:58:07: MPL - Test vystupu BNL (False) - close:23.64(IB), PASL:21.98, MaxHigh:26.85
+2021-06-28 21:58:09: MPL - Test vystupu CCRN (False) - close:16.68(IB), PASL:15.54, MaxHigh:18.9
+2021-06-28 21:58:10: MPL - Test vystupu EARN (False) - close:12.13(IB), PASL:12.05, MaxHigh:13.92
+2021-06-28 21:58:11: MPL - Test vystupu GMRE (False) - close:14.89(IB), PASL:14.59, MaxHigh:15.98
+2021-06-28 21:58:13: MPL - Test vystupu GTY (True) - close:31.2(IB), PASL:31.34, MaxHigh:34.21
+2021-06-28 21:58:14: MPL - Test vystupu HEAR (True) - close:32.76(IB), PASL:29.55, MaxHigh:38.7
+2021-06-28 21:58:15: MPL - Test vystupu SFM (False) - close:26.48(IB), PASL:25.38, MaxHigh:29.35
+2021-06-28 21:58:17: MPL - Test vystupu STAG (False) - close:37.77(IB), PASL:36.91, MaxHigh:39.66
+2021-06-28 21:58:17: MPL - Vystupni signaly: ['GTY', 'HEAR']
+2021-06-28 21:58:20: MPL - PermID 135902848, GTY SELL DAY MKT 406.0 OCA:265083714, Filled
+2021-06-28 21:58:20: MPL - PermID 135902849, HEAR SELL DAY MKT 410.0 OCA:1717445560, Filled
+2021-06-28 21:58:20: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-28 21:58:20: IDR - Nove signaly: ['TBPH', 'VIR', 'GATO', 'DM', 'AGTI', 'PUMP', 'SANA', 'CTLP', 'BTRS', 'ATI']
+2021-06-28 21:58:21: IDR - Ucet EUR - prideleny kapital (%): 195118.58 USD
+2021-06-28 21:58:22: IDR - Otevrene 2 pozice: ['CTLP', 'PUMP']
+2021-06-28 21:58:23: IDR - 
+2021-06-28 21:58:23: IDR - 
+2021-06-28 21:58:23: IDR - Vystupni signaly: ['CTLP', 'PUMP']
+2021-06-28 21:58:25: IDR - PermID 135903222, CTLP SELL DAY MKT 1734.0 OCA:135900146, Submitted
+2021-06-28 21:58:25: IDR - PermID 135903223, PUMP SELL DAY MKT 2034.0 OCA:135900144, Submitted
+2021-06-28 21:58:25: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-28 21:58:25: AOS - Konec pripravy prikazu
+2021-06-29 15:30:13: MPL - Nove signaly: ['MMAT', 'NAPA', 'NESR', 'AGL', 'BSY', 'CCRN']
+2021-06-29 15:30:15: MPL - Ucet EUR - prideleny kapital (%): 194920.7 USD
+2021-06-29 15:30:17: MPL - Otevrene 6 pozice: ['BNL', 'CCRN', 'EARN', 'GMRE', 'SFM', 'STAG']
+2021-06-29 15:30:18: MPL - Po prodejich otevrene 6 pozice: ['BNL', 'CCRN', 'EARN', 'GMRE', 'SFM', 'STAG']
+2021-06-29 15:30:18: MPL - Pocet volnych pozic: 9/15
+2021-06-29 15:30:18: MPL - Tickery pro vstup: ['MMAT', 'NAPA', 'NESR', 'AGL', 'BSY']
+2021-06-29 15:30:24: MPL - PermID 980794624, MMAT BUY DAY LMT 2312.0, Submitted
+2021-06-29 15:30:24: MPL - PermID 980794625, MMAT SELL GTC STP 2312.0, PreSubmitted
+2021-06-29 15:30:24: MPL - PermID 980794627, NAPA BUY DAY LMT 613.0, Submitted
+2021-06-29 15:30:24: MPL - PermID 980794628, NAPA SELL GTC STP 613.0, PreSubmitted
+2021-06-29 15:30:24: MPL - PermID 0, NESR BUY DAY LMT 916.0, PendingSubmit
+2021-06-29 15:30:24: MPL - PermID 980794631, NESR SELL GTC STP 916.0, PreSubmitted
+2021-06-29 15:30:24: MPL - PermID 0, AGL BUY DAY LMT 338.0, PendingSubmit
+2021-06-29 15:30:24: MPL - PermID 980794634, AGL SELL GTC STP 338.0, PreSubmitted
+2021-06-29 15:30:24: MPL - PermID 0, BSY BUY DAY LMT 215.0, PendingSubmit
+2021-06-29 15:30:24: MPL - PermID 980794637, BSY SELL GTC STP 215.0, PreSubmitted
+2021-06-29 15:30:42: IDR - Nove signaly: ['CVM', 'EXEL', 'CRC', 'SLCA', 'GBT', 'TEN', 'BCRX', 'PBF', 'DK', 'CVI']
+2021-06-29 15:30:42: IDR - Ucet EUR - prideleny kapital (%): 195034.6 USD
+2021-06-29 15:30:44: IDR - Otevrene 0 pozice: []
+2021-06-29 15:30:45: IDR - Po prodejich otevrene 0 pozice: []
+2021-06-29 15:30:45: IDR - Pocet volnych pozic: 10/10
+2021-06-29 15:30:45: IDR - Tickery pro vstup: ['CVM', 'EXEL', 'CRC', 'SLCA', 'GBT', 'TEN', 'BCRX', 'PBF', 'DK', 'CVI']
+2021-06-29 15:30:58: IDR - PermID 980794639, CVM BUY DAY LMT 2188.0, Submitted
+2021-06-29 15:30:58: IDR - PermID 980794640, EXEL BUY DAY LMT 1192.0, Submitted
+2021-06-29 15:30:58: IDR - PermID 980794641, CRC BUY DAY LMT 689.0, Submitted
+2021-06-29 15:30:58: IDR - PermID 980794642, SLCA BUY DAY LMT 1866.0, Submitted
+2021-06-29 15:30:58: IDR - PermID 980794643, GBT BUY DAY LMT 622.0, Submitted
+2021-06-29 15:30:59: IDR - PermID 980794644, TEN BUY DAY LMT 1076.0, Submitted
+2021-06-29 15:30:59: IDR - PermID 980794645, BCRX BUY DAY LMT 1309.0, Submitted
+2021-06-29 15:30:59: IDR - PermID 980794646, PBF BUY DAY LMT 1388.0, Submitted
+2021-06-29 15:30:59: IDR - PermID 980794647, DK BUY DAY LMT 983.0, Submitted
+2021-06-29 15:30:59: IDR - PermID 0, CVI BUY DAY LMT 1122.0, PendingSubmit
+2021-06-29 15:30:59: AOS - Konec pripravy prikazu
+2021-06-29 21:58:03: MPL - Nove signaly: ['MMAT', 'NAPA', 'NESR', 'AGL', 'BSY', 'CCRN']
+2021-06-29 21:58:04: MPL - Ucet EUR - prideleny kapital (%): 194827.68 USD
+2021-06-29 21:58:05: MPL - Otevrene 7 pozice: ['BNL', 'CCRN', 'EARN', 'GMRE', 'NAPA', 'SFM', 'STAG']
+2021-06-29 21:58:07: MPL - Test vystupu BNL (False) - close:23.29(IB), PASL:21.98, MaxHigh:26.85
+2021-06-29 21:58:08: MPL - Test vystupu CCRN (False) - close:16.46(IB), PASL:15.54, MaxHigh:18.9
+2021-06-29 21:58:09: MPL - Test vystupu EARN (True) - close:11.85(IB), PASL:12.05, MaxHigh:13.92
+2021-06-29 21:58:10: MPL - Test vystupu GMRE (False) - close:14.67(IB), PASL:14.59, MaxHigh:15.98
+2021-06-29 21:58:11: MPL - Test vystupu NAPA (False) - close:21.48(IB), PASL:20.08, MaxHigh:24.55
+2021-06-29 21:58:12: MPL - Test vystupu SFM (True) - close:25.33(IB), PASL:25.38, MaxHigh:29.35
+2021-06-29 21:58:14: MPL - Test vystupu STAG (False) - close:37.52(IB), PASL:36.91, MaxHigh:39.66
+2021-06-29 21:58:14: MPL - Vystupni signaly: ['EARN', 'SFM']
+2021-06-29 21:58:17: MPL - PermID 980795201, EARN SELL DAY MKT 1043.0 OCA:1717445573, Filled
+2021-06-29 21:58:17: MPL - PermID 980795202, SFM SELL DAY MKT 493.0 OCA:1007385218, Filled
+2021-06-29 21:58:17: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-29 21:58:17: IDR - Nove signaly: ['CVM', 'EXEL', 'CRC', 'SLCA', 'GBT', 'TEN', 'BCRX', 'PBF', 'DK', 'CVI']
+2021-06-29 21:58:18: IDR - Ucet EUR - prideleny kapital (%): 194829.58 USD
+2021-06-29 21:58:20: IDR - Otevrene 0 pozice: []
+2021-06-29 21:58:20: IDR - Vystupni signaly: []
+2021-06-29 21:58:20: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-29 21:58:20: AOS - Konec pripravy prikazu
+2021-06-30 15:30:13: MPL - Nove signaly: ['ATOS', 'MMAT', 'ATEX', 'AXNX', 'NAPA', 'SUPN', 'VCEL', 'AGL']
+2021-06-30 15:30:15: MPL - Ucet EUR - prideleny kapital (%): 195122.04 USD
+2021-06-30 15:30:17: MPL - Otevrene 5 pozice: ['BNL', 'CCRN', 'GMRE', 'NAPA', 'STAG']
+2021-06-30 15:30:17: MPL - Po prodejich otevrene 5 pozice: ['BNL', 'CCRN', 'GMRE', 'NAPA', 'STAG']
+2021-06-30 15:30:17: MPL - Pocet volnych pozic: 10/15
+2021-06-30 15:30:17: MPL - Tickery pro vstup: ['ATOS', 'MMAT', 'ATEX', 'AXNX', 'SUPN', 'VCEL', 'AGL']
+2021-06-30 15:30:27: MPL - PermID 21730445, ATOS BUY DAY LMT 2068.0, Submitted
+2021-06-30 15:30:27: MPL - PermID 21730446, ATOS SELL GTC STP 2068.0, PreSubmitted
+2021-06-30 15:30:27: MPL - PermID 21730448, MMAT BUY DAY LMT 2638.0, Submitted
+2021-06-30 15:30:27: MPL - PermID 21730449, MMAT SELL GTC STP 2638.0, PreSubmitted
+2021-06-30 15:30:27: MPL - PermID 21730450, ATEX BUY DAY LMT 223.0, Submitted
+2021-06-30 15:30:27: MPL - PermID 21730451, ATEX SELL GTC STP 223.0, PreSubmitted
+2021-06-30 15:30:27: MPL - PermID 0, AXNX BUY DAY LMT 211.0, PendingSubmit
+2021-06-30 15:30:27: MPL - PermID 21730453, AXNX SELL GTC STP 211.0, PreSubmitted
+2021-06-30 15:30:27: MPL - PermID 0, SUPN BUY DAY LMT 423.0, PendingSubmit
+2021-06-30 15:30:27: MPL - PermID 21730455, SUPN SELL GTC STP 423.0, PreSubmitted
+2021-06-30 15:30:27: MPL - PermID 21730456, VCEL BUY DAY LMT 238.0, Submitted
+2021-06-30 15:30:28: MPL - PermID 21730457, VCEL SELL GTC STP 238.0, PreSubmitted
+2021-06-30 15:30:28: MPL - PermID 0, AGL BUY DAY LMT 345.0, PendingSubmit
+2021-06-30 15:30:28: MPL - PermID 21730459, AGL SELL GTC STP 345.0, PreSubmitted
+2021-06-30 15:30:38: IDR - Nove signaly: ['AVXL', 'VCEL', 'SPCE', 'BTX', 'KYMR', 'PRVA', 'XONE', 'AERI', 'ATOM', 'DMTK']
+2021-06-30 15:30:39: IDR - Ucet EUR - prideleny kapital (%): 195138.88 USD
+2021-06-30 15:30:40: IDR - Otevrene 1 pozice: ['AVXL']
+2021-06-30 15:30:41: IDR - Po prodejich otevrene 1 pozice: ['AVXL']
+2021-06-30 15:30:41: IDR - Pocet volnych pozic: 9/10
+2021-06-30 15:30:41: IDR - Tickery pro vstup: ['SPCE', 'BTX', 'KYMR', 'PRVA', 'XONE', 'AERI', 'ATOM', 'DMTK']
+2021-06-30 15:30:52: IDR - PermID 21730460, SPCE BUY DAY LMT 509.0, Submitted
+2021-06-30 15:30:52: IDR - PermID 21730461, BTX BUY DAY LMT 1296.0, Submitted
+2021-06-30 15:30:52: IDR - PermID 21730462, KYMR BUY DAY LMT 490.0, Submitted
+2021-06-30 15:30:52: IDR - PermID 21730463, PRVA BUY DAY LMT 472.0, Submitted
+2021-06-30 15:30:52: IDR - PermID 21730464, XONE BUY DAY LMT 972.0, Submitted
+2021-06-30 15:30:52: IDR - PermID 0, AERI BUY DAY LMT 1318.0, PendingSubmit
+2021-06-30 15:30:52: IDR - PermID 0, ATOM BUY DAY LMT 982.0, PendingSubmit
+2021-06-30 15:30:52: IDR - PermID 0, DMTK BUY DAY LMT 483.0, PendingSubmit
+2021-06-30 15:30:52: AOS - Konec pripravy prikazu
+2021-06-30 21:58:03: MPL - Nove signaly: ['ATOS', 'MMAT', 'ATEX', 'AXNX', 'NAPA', 'SUPN', 'VCEL', 'AGL']
+2021-06-30 21:58:04: MPL - Ucet EUR - prideleny kapital (%): 195118.46 USD
+2021-06-30 21:58:05: MPL - Otevrene 8 pozice: ['ATOS', 'BNL', 'CCRN', 'GMRE', 'NAPA', 'STAG', 'SUPN', 'VCEL']
+2021-06-30 21:58:07: MPL - Test vystupu ATOS (False) - close:6.2701(IB), PASL:5.13, MaxHigh:9.8
+2021-06-30 21:58:08: MPL - Test vystupu BNL (False) - close:23.45(IB), PASL:21.98, MaxHigh:26.85
+2021-06-30 21:58:09: MPL - Test vystupu CCRN (False) - close:16.54(IB), PASL:15.54, MaxHigh:18.9
+2021-06-30 21:58:11: MPL - Test vystupu GMRE (False) - close:14.76(IB), PASL:14.59, MaxHigh:15.98
+2021-06-30 21:58:12: MPL - Test vystupu NAPA (True) - close:22.1(IB), PASL:20.08, MaxHigh:24.55
+2021-06-30 21:58:13: MPL - Test vystupu STAG (False) - close:37.45(IB), PASL:36.91, MaxHigh:39.66
+2021-06-30 21:58:14: MPL - Test vystupu SUPN (False) - close:30.81(IB), PASL:29.52, MaxHigh:34.29
+2021-06-30 21:58:16: MPL - Test vystupu VCEL (False) - close:52.45(IB), PASL:49.82, MaxHigh:68.94
+2021-06-30 21:58:16: MPL - Vystupni signaly: ['NAPA']
+2021-06-30 21:58:17: MPL - PermID 21731543, NAPA SELL DAY MKT 613.0 OCA:980794628, Submitted
+2021-06-30 21:58:17: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-30 21:58:17: IDR - Nove signaly: ['AVXL', 'VCEL', 'SPCE', 'BTX', 'KYMR', 'PRVA', 'XONE', 'AERI', 'ATOM', 'DMTK']
+2021-06-30 21:58:18: IDR - Ucet EUR - prideleny kapital (%): 195080.98 USD
+2021-06-30 21:58:19: IDR - Otevrene 0 pozice: []
+2021-06-30 21:58:20: IDR - Vystupni signaly: []
+2021-06-30 21:58:20: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-06-30 21:58:20: AOS - Konec pripravy prikazu
+2021-07-01 15:30:15: MPL - Nove signaly: ['ATOS', 'MMAT', 'PRVA', 'ATEX', 'NTNX', 'EXR', 'SCVL']
+2021-07-01 15:30:17: MPL - Ucet EUR - prideleny kapital (%): 195392.9 USD
+2021-07-01 15:30:19: MPL - Otevrene 7 pozice: ['ATOS', 'BNL', 'CCRN', 'GMRE', 'STAG', 'SUPN', 'VCEL']
+2021-07-01 15:30:20: MPL - Po prodejich otevrene 7 pozice: ['ATOS', 'BNL', 'CCRN', 'GMRE', 'STAG', 'SUPN', 'VCEL']
+2021-07-01 15:30:20: MPL - Pocet volnych pozic: 8/15
+2021-07-01 15:30:20: MPL - Tickery pro vstup: ['MMAT', 'PRVA', 'ATEX', 'NTNX', 'EXR', 'SCVL']
+2021-07-01 15:30:28: MPL - PermID 1924340238, MMAT BUY DAY LMT 2342.0, Submitted
+2021-07-01 15:30:28: MPL - PermID 1924340239, MMAT SELL GTC STP 2342.0, PreSubmitted
+2021-07-01 15:30:28: MPL - PermID 1924340241, PRVA BUY DAY LMT 309.0, Submitted
+2021-07-01 15:30:28: MPL - PermID 1924340242, PRVA SELL GTC STP 309.0, PreSubmitted
+2021-07-01 15:30:28: MPL - PermID 0, ATEX BUY DAY LMT 222.0, PendingSubmit
+2021-07-01 15:30:29: MPL - PermID 1924340245, ATEX SELL GTC STP 222.0, PreSubmitted
+2021-07-01 15:30:29: MPL - PermID 0, NTNX BUY DAY LMT 349.0, PendingSubmit
+2021-07-01 15:30:29: MPL - PermID 1924340248, NTNX SELL GTC STP 349.0, PreSubmitted
+2021-07-01 15:30:29: MPL - PermID 1924340250, EXR BUY DAY LMT 80.0, Submitted
+2021-07-01 15:30:29: MPL - PermID 1924340251, EXR SELL GTC STP 80.0, PreSubmitted
+2021-07-01 15:30:29: MPL - PermID 1924340253, SCVL BUY DAY LMT 189.0, Submitted
+2021-07-01 15:30:29: MPL - PermID 1924340254, SCVL SELL GTC STP 189.0, PreSubmitted
+2021-07-01 15:30:45: IDR - Nove signaly: ['CERE', 'AVIR', 'DV', 'REKR', 'VCEL', 'MVIS', 'MGNI', 'PRAX', 'APPN', 'BCAB']
+2021-07-01 15:30:45: IDR - Ucet EUR - prideleny kapital (%): 195232.52 USD
+2021-07-01 15:30:47: IDR - Otevrene 0 pozice: []
+2021-07-01 15:30:48: IDR - Po prodejich otevrene 0 pozice: []
+2021-07-01 15:30:48: IDR - Pocet volnych pozic: 10/10
+2021-07-01 15:30:48: IDR - Tickery pro vstup: ['CERE', 'AVIR', 'DV', 'REKR', 'MVIS', 'MGNI', 'PRAX', 'APPN', 'BCAB']
+2021-07-01 15:31:00: IDR - PermID 1924340255, CERE BUY DAY LMT 885.0, Submitted
+2021-07-01 15:31:01: IDR - PermID 1924340256, AVIR BUY DAY LMT 1031.0, Submitted
+2021-07-01 15:31:01: IDR - PermID 1924340257, DV BUY DAY LMT 508.0, Submitted
+2021-07-01 15:31:01: IDR - PermID 0, REKR BUY DAY LMT 1937.0, Cancelled
+2021-07-01 15:31:01: IDR - PermID 0, MVIS BUY DAY LMT 1264.0, Cancelled
+2021-07-01 15:31:01: IDR - PermID 1924340258, MGNI BUY DAY LMT 602.0, Submitted
+2021-07-01 15:31:01: IDR - PermID 1924340259, PRAX BUY DAY LMT 1154.0, Submitted
+2021-07-01 15:31:01: IDR - PermID 1924340260, APPN BUY DAY LMT 151.0, Submitted
+2021-07-01 15:31:01: IDR - PermID 1924340261, BCAB BUY DAY LMT 495.0, Submitted
+2021-07-01 15:31:01: AOS - Konec pripravy prikazu
+2021-07-01 21:58:03: MPL - Nove signaly: ['ATOS', 'MMAT', 'PRVA', 'ATEX', 'NTNX', 'EXR', 'SCVL']
+2021-07-01 21:58:04: MPL - Ucet EUR - prideleny kapital (%): 195345.18 USD
+2021-07-01 21:58:05: MPL - Otevrene 7 pozice: ['ATOS', 'BNL', 'CCRN', 'GMRE', 'STAG', 'SUPN', 'VCEL']
+2021-07-01 21:58:07: MPL - Test vystupu ATOS (False) - close:6.375(IB), PASL:5.13, MaxHigh:9.8
+2021-07-01 21:58:08: MPL - Test vystupu BNL (False) - close:23.61(IB), PASL:21.98, MaxHigh:26.85
+2021-07-01 21:58:12: MPL - Test vystupu CCRN (False) - close:16.44(IB), PASL:15.54, MaxHigh:18.9
+2021-07-01 21:58:14: MPL - Test vystupu GMRE (False) - close:14.81(IB), PASL:14.59, MaxHigh:15.98
+2021-07-01 21:58:15: MPL - Test vystupu STAG (False) - close:37.4(IB), PASL:36.91, MaxHigh:39.66
+2021-07-01 21:58:17: MPL - Test vystupu SUPN (False) - close:31.37(IB), PASL:29.52, MaxHigh:34.29
+2021-07-01 21:58:17: MPL - Test vystupu VCEL (False) - close:52.64(IB), PASL:49.82, MaxHigh:68.94
+2021-07-01 21:58:17: MPL - Vystupni signaly: []
+2021-07-01 21:58:17: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-07-01 21:58:17: IDR - Nove signaly: ['CERE', 'AVIR', 'DV', 'REKR', 'VCEL', 'MVIS', 'MGNI', 'PRAX', 'APPN', 'BCAB']
+2021-07-01 21:58:18: IDR - Ucet EUR - prideleny kapital (%): 195357.54 USD
+2021-07-01 21:58:20: IDR - Otevrene 0 pozice: []
+2021-07-01 21:58:20: IDR - Vystupni signaly: []
+2021-07-01 21:58:21: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-07-01 21:58:21: AOS - Konec pripravy prikazu
+2021-07-02 15:30:14: MPL - Nove signaly: ['ATOS', 'MMAT', 'PRVA', 'DV', 'LMAT', 'NTNX', 'NAPA', 'EPAM', 'SCVL', 'AGL']
+2021-07-02 15:30:17: MPL - Ucet EUR - prideleny kapital (%): 195337.32 USD
+2021-07-02 15:30:18: MPL - Otevrene 7 pozice: ['ATOS', 'BNL', 'CCRN', 'GMRE', 'STAG', 'SUPN', 'VCEL']
+2021-07-02 15:30:19: MPL - Po prodejich otevrene 7 pozice: ['ATOS', 'BNL', 'CCRN', 'GMRE', 'STAG', 'SUPN', 'VCEL']
+2021-07-02 15:30:19: MPL - Pocet volnych pozic: 8/15
+2021-07-02 15:30:19: MPL - Tickery pro vstup: ['MMAT', 'PRVA', 'DV', 'LMAT', 'NTNX', 'NAPA', 'EPAM', 'SCVL', 'AGL']
+2021-07-02 15:30:30: MPL - PermID 1537329278, MMAT BUY DAY LMT 2308.0, Submitted
+2021-07-02 15:30:30: MPL - PermID 1537329280, MMAT SELL GTC STP 2308.0, PreSubmitted
+2021-07-02 15:30:30: MPL - PermID 1537329282, PRVA BUY DAY LMT 316.0, Submitted
+2021-07-02 15:30:30: MPL - PermID 1537329283, PRVA SELL GTC STP 316.0, PreSubmitted
+2021-07-02 15:30:30: MPL - PermID 1537329285, DV BUY DAY LMT 334.0, Submitted
+2021-07-02 15:30:30: MPL - PermID 1537329286, DV SELL GTC STP 334.0, PreSubmitted
+2021-07-02 15:30:30: MPL - PermID 1537329288, LMAT BUY DAY LMT 220.0, Submitted
+2021-07-02 15:30:30: MPL - PermID 1537329289, LMAT SELL GTC STP 220.0, PreSubmitted
+2021-07-02 15:30:30: MPL - PermID 1537329291, NTNX BUY DAY LMT 347.0, Submitted
+2021-07-02 15:30:30: MPL - PermID 1537329292, NTNX SELL GTC STP 347.0, PreSubmitted
+2021-07-02 15:30:30: MPL - PermID 1537329293, NAPA BUY DAY LMT 621.0, Submitted
+2021-07-02 15:30:30: MPL - PermID 1537329294, NAPA SELL GTC STP 621.0, PreSubmitted
+2021-07-02 15:30:30: MPL - PermID 1537329295, EPAM BUY DAY LMT 25.0, Submitted
+2021-07-02 15:30:31: MPL - PermID 1537329296, EPAM SELL GTC STP 25.0, PreSubmitted
+2021-07-02 15:30:31: MPL - PermID 1537329297, SCVL BUY DAY LMT 187.0, Submitted
+2021-07-02 15:30:31: MPL - PermID 1537329298, SCVL SELL GTC STP 187.0, PreSubmitted
+2021-07-02 15:31:02: IDR - Nove signaly: ['NVCR', 'TSP', 'FUV', 'VIR', 'HNST', 'CVAC', 'BEEM', 'WBA', 'DMTK', 'TNK']
+2021-07-02 15:31:03: IDR - Ucet EUR - prideleny kapital (%): 195201.68 USD
+2021-07-02 15:31:04: IDR - Otevrene 0 pozice: []
+2021-07-02 15:31:05: IDR - Po prodejich otevrene 0 pozice: []
+2021-07-02 15:31:05: IDR - Pocet volnych pozic: 10/10
+2021-07-02 15:31:05: IDR - Tickery pro vstup: ['NVCR', 'TSP', 'FUV', 'VIR', 'HNST', 'CVAC', 'BEEM', 'WBA', 'DMTK', 'TNK']
+2021-07-02 15:31:19: IDR - PermID 1537329319, NVCR BUY DAY LMT 110.0, Submitted
+2021-07-02 15:31:19: IDR - PermID 1537329320, TSP BUY DAY LMT 357.0, Submitted
+2021-07-02 15:31:19: IDR - PermID 1537329321, FUV BUY DAY LMT 1372.0, Submitted
+2021-07-02 15:31:19: IDR - PermID 1537329322, VIR BUY DAY LMT 477.0, Submitted
+2021-07-02 15:31:19: IDR - PermID 1537329323, HNST BUY DAY LMT 1374.0, Submitted
+2021-07-02 15:31:19: IDR - PermID 1537329324, CVAC BUY DAY LMT 335.0, Submitted
+2021-07-02 15:31:19: IDR - PermID 1537329325, BEEM BUY DAY LMT 590.0, Submitted
+2021-07-02 15:31:19: IDR - PermID 1537329326, WBA BUY DAY LMT 412.0, Submitted
+2021-07-02 15:31:19: IDR - PermID 1537329327, DMTK BUY DAY LMT 543.0, Submitted
+2021-07-02 15:31:19: IDR - PermID 1537329328, TNK BUY DAY LMT 1527.0, Submitted
+2021-07-02 15:31:20: AOS - Konec pripravy prikazu
+2021-07-02 21:58:03: MPL - Nove signaly: ['ATOS', 'MMAT', 'PRVA', 'DV', 'LMAT', 'NTNX', 'NAPA', 'EPAM', 'SCVL', 'AGL']
+2021-07-02 21:58:04: MPL - Ucet EUR - prideleny kapital (%): 194681.6 USD
+2021-07-02 21:58:05: MPL - Otevrene 6 pozice: ['BNL', 'CCRN', 'GMRE', 'STAG', 'SUPN', 'VCEL']
+2021-07-02 21:58:08: MPL - Test vystupu BNL (True) - close:24.1(IB), PASL:21.98, MaxHigh:26.85
+2021-07-02 21:58:12: MPL - Test vystupu CCRN (False) - close:15.79(IB), PASL:15.54, MaxHigh:18.9
+2021-07-02 21:58:14: MPL - Test vystupu GMRE (True) - close:14.86(IB), PASL:14.59, MaxHigh:15.98
+2021-07-02 21:58:15: MPL - Test vystupu STAG (True) - close:37.73(IB), PASL:36.91, MaxHigh:39.66
+2021-07-02 21:58:16: MPL - Test vystupu SUPN (False) - close:30.33(IB), PASL:29.52, MaxHigh:34.29
+2021-07-02 21:58:17: MPL - Test vystupu VCEL (False) - close:51.97(IB), PASL:49.82, MaxHigh:68.94
+2021-07-02 21:58:17: MPL - Vystupni signaly: ['BNL', 'GMRE', 'STAG']
+2021-07-02 21:58:21: MPL - PermID 1537330020, BNL SELL DAY MKT 558.0 OCA:1007385212, Filled
+2021-07-02 21:58:21: MPL - PermID 1537330021, GMRE SELL DAY MKT 873.0 OCA:265083716, Filled
+2021-07-02 21:58:21: MPL - PermID 1537330022, STAG SELL DAY MKT 346.0 OCA:1007385215, Filled
+2021-07-02 21:58:21: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-07-02 21:58:21: IDR - Nove signaly: ['NVCR', 'TSP', 'FUV', 'VIR', 'HNST', 'CVAC', 'BEEM', 'WBA', 'DMTK', 'TNK']
+2021-07-02 21:58:22: IDR - Ucet EUR - prideleny kapital (%): 194665.0 USD
+2021-07-02 21:58:24: IDR - Otevrene 1 pozice: ['FUV']
+2021-07-02 21:58:24: IDR - 
+2021-07-02 21:58:24: IDR - Vystupni signaly: ['FUV']
+2021-07-02 21:58:26: IDR - PermID 1537330143, FUV SELL DAY MKT 1372.0 OCA:1537329321, Filled
+2021-07-02 21:58:26: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-07-02 21:58:26: AOS - Konec pripravy prikazu
+2021-07-05 15:30:13: MPL - Nove signaly: ['SWBI', 'MMAT', 'LMAT', 'ATOS', 'NTNX', 'DV', 'SCVL', 'ERII', 'KIDS', 'SHOO']
+2021-07-05 15:30:14: MPL - Behem provadeni skriptu doslo k chybe : [WinError 1225] Vzd·len˝ poËÌtaË odmÌtl sÌùovÈ p¯ipojenÌ
+2021-07-05 15:30:15: AOS - Konec pripravy prikazu
+2021-07-05 21:58:02: MPL - Nove signaly: ['SWBI', 'MMAT', 'LMAT', 'ATOS', 'NTNX', 'DV', 'SCVL', 'ERII', 'KIDS', 'SHOO']
+2021-07-05 21:58:03: MPL - Behem provadeni skriptu doslo k chybe : [WinError 1225] Vzd·len˝ poËÌtaË odmÌtl sÌùovÈ p¯ipojenÌ
+2021-07-05 21:58:04: AOS - Konec pripravy prikazu
+2021-07-06 15:30:13: MPL - Nove signaly: ['SWBI', 'MMAT', 'LMAT', 'ATOS', 'NTNX', 'DV', 'SCVL', 'ERII', 'KIDS', 'SHOO']
+2021-07-06 15:30:15: MPL - Ucet EUR - prideleny kapital (%): 194933.78 USD
+2021-07-06 15:30:16: MPL - Otevrene 5 pozice: ['CCRN', 'IDT', 'NAPA', 'SUPN', 'VCEL']
+2021-07-06 15:30:17: MPL - Po prodejich otevrene 5 pozice: ['CCRN', 'IDT', 'NAPA', 'SUPN', 'VCEL']
+2021-07-06 15:30:17: MPL - Pocet volnych pozic: 10/15
+2021-07-06 15:30:17: MPL - Tickery pro vstup: ['SWBI', 'MMAT', 'LMAT', 'ATOS', 'NTNX', 'DV', 'SCVL', 'ERII', 'KIDS', 'SHOO']
+2021-07-06 15:30:32: MPL - PermID 957074462, SWBI BUY DAY LMT 455.0, Submitted
+2021-07-06 15:30:32: MPL - PermID 957074464, SWBI SELL GTC STP 455.0, PreSubmitted
+2021-07-06 15:30:32: MPL - PermID 957074466, MMAT BUY DAY LMT 2433.0, Submitted
+2021-07-06 15:30:32: MPL - PermID 957074467, MMAT SELL GTC STP 2433.0, PreSubmitted
+2021-07-06 15:30:32: MPL - PermID 957074469, LMAT BUY DAY LMT 222.0, Submitted
+2021-07-06 15:30:32: MPL - PermID 957074470, LMAT SELL GTC STP 222.0, PreSubmitted
+2021-07-06 15:30:32: MPL - PermID 957074472, ATOS BUY DAY LMT 2887.0, Submitted
+2021-07-06 15:30:32: MPL - PermID 957074473, ATOS SELL GTC STP 2887.0, PreSubmitted
+2021-07-06 15:30:32: MPL - PermID 957074475, NTNX BUY DAY LMT 345.0, Submitted
+2021-07-06 15:30:32: MPL - PermID 957074476, NTNX SELL GTC STP 345.0, PreSubmitted
+2021-07-06 15:30:32: MPL - PermID 957074477, DV BUY DAY LMT 351.0, Submitted
+2021-07-06 15:30:32: MPL - PermID 957074478, DV SELL GTC STP 351.0, PreSubmitted
+2021-07-06 15:30:32: MPL - PermID 957074479, SCVL BUY DAY LMT 188.0, Submitted
+2021-07-06 15:30:32: MPL - PermID 957074480, SCVL SELL GTC STP 188.0, PreSubmitted
+2021-07-06 15:30:32: MPL - PermID 957074481, ERII BUY DAY LMT 617.0, Submitted
+2021-07-06 15:30:33: MPL - PermID 957074482, ERII SELL GTC STP 617.0, PreSubmitted
+2021-07-06 15:30:33: MPL - PermID 957074483, KIDS BUY DAY LMT 213.0, Submitted
+2021-07-06 15:30:33: MPL - PermID 957074484, KIDS SELL GTC STP 213.0, PreSubmitted
+2021-07-06 15:30:33: MPL - PermID 0, SHOO BUY DAY LMT 305.0, PendingSubmit
+2021-07-06 15:30:33: MPL - PermID 957074486, SHOO SELL GTC STP 305.0, PreSubmitted
+2021-07-06 15:31:25: IDR - Nove signaly: ['ARWR', 'CERE', 'APPS', 'SWBI', 'BFLY', 'WKHS', 'FUV', 'VSTO', 'HYRE', 'ATER']
+2021-07-06 15:31:26: IDR - Ucet EUR - prideleny kapital (%): 194922.96 USD
+2021-07-06 15:31:28: IDR - Otevrene 0 pozice: []
+2021-07-06 15:31:28: IDR - Po prodejich otevrene 0 pozice: []
+2021-07-06 15:31:28: IDR - Pocet volnych pozic: 10/10
+2021-07-06 15:31:28: IDR - Tickery pro vstup: ['ARWR', 'CERE', 'APPS', 'BFLY', 'WKHS', 'FUV', 'VSTO', 'HYRE', 'ATER']
+2021-07-06 15:31:41: IDR - PermID 957074535, ARWR BUY DAY LMT 340.0, Submitted
+2021-07-06 15:31:41: IDR - PermID 957074536, CERE BUY DAY LMT 1005.0, Submitted
+2021-07-06 15:31:41: IDR - PermID 957074537, APPS BUY DAY LMT 293.0, Submitted
+2021-07-06 15:31:41: IDR - PermID 957074538, BFLY BUY DAY LMT 1656.0, Submitted
+2021-07-06 15:31:41: IDR - PermID 957074539, WKHS BUY DAY LMT 1538.0, Submitted
+2021-07-06 15:31:41: IDR - PermID 957074540, FUV BUY DAY LMT 1556.0, Submitted
+2021-07-06 15:31:41: IDR - PermID 957074541, VSTO BUY DAY LMT 501.0, Submitted
+2021-07-06 15:31:41: IDR - PermID 957074542, HYRE BUY DAY LMT 1098.0, Submitted
+2021-07-06 15:31:41: IDR - PermID 957074543, ATER BUY DAY LMT 1527.0, Submitted
+2021-07-06 15:31:41: AOS - Konec pripravy prikazu
+2021-07-06 21:58:03: MPL - Nove signaly: ['SWBI', 'MMAT', 'LMAT', 'ATOS', 'NTNX', 'DV', 'SCVL', 'ERII', 'KIDS', 'SHOO']
+2021-07-06 21:58:03: MPL - Ucet EUR - prideleny kapital (%): 195077.94 USD
+2021-07-06 21:58:05: MPL - Otevrene 8 pozice: ['CCRN', 'KIDS', 'LMAT', 'NAPA', 'SCVL', 'SHOO', 'SUPN', 'VCEL']
+2021-07-06 21:58:07: MPL - Test vystupu CCRN (False) - close:15.82(IB), PASL:15.54, MaxHigh:18.9
+2021-07-06 21:58:08: MPL - Test vystupu KIDS (False) - close:62.09(IB), PASL:58.35, MaxHigh:68.0
+2021-07-06 21:58:09: MPL - Test vystupu LMAT (False) - close:58.8(IB), PASL:56.37, MaxHigh:64.5
+2021-07-06 21:58:10: MPL - Test vystupu NAPA (False) - close:20.61(IB), PASL:19.76, MaxHigh:24.55
+2021-07-06 21:58:11: MPL - Test vystupu SCVL (False) - close:69.73(IB), PASL:65.28, MaxHigh:79.81
+2021-07-06 21:58:12: MPL - Test vystupu SHOO (False) - close:42.58(IB), PASL:41.46, MaxHigh:45.87
+2021-07-06 21:58:12: MPL - Test vystupu SUPN (False) - close:30.12(IB), PASL:29.52, MaxHigh:34.29
+2021-07-06 21:58:13: MPL - Test vystupu VCEL (True) - close:54.0(IB), PASL:49.82, MaxHigh:68.94
+2021-07-06 21:58:13: MPL - Vystupni signaly: ['VCEL']
+2021-07-06 21:58:15: MPL - PermID 957075972, VCEL SELL DAY MKT 238.0 OCA:21730457, Filled
+2021-07-06 21:58:15: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-07-06 21:58:15: IDR - Nove signaly: ['ARWR', 'CERE', 'APPS', 'SWBI', 'BFLY', 'WKHS', 'FUV', 'VSTO', 'HYRE', 'ATER']
+2021-07-06 21:58:16: IDR - Ucet EUR - prideleny kapital (%): 195082.24 USD
+2021-07-06 21:58:17: IDR - Otevrene 0 pozice: []
+2021-07-06 21:58:18: IDR - Vystupni signaly: []
+2021-07-06 21:58:18: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-07-06 21:58:18: AOS - Konec pripravy prikazu
+2021-07-07 15:30:12: MPL - Nove signaly: ['NTLA', 'CERE', 'TSP', 'BEAM', 'POWW', 'HCI', 'LMAT', 'NTNX', 'ERII', 'CLDX', 'DV', 'SCVL', 'COWN', 'AR', 'KIDS', 'MTDR']
+2021-07-07 15:30:15: MPL - Ucet EUR - prideleny kapital (%): 194883.24 USD
+2021-07-07 15:30:17: MPL - Otevrene 7 pozice: ['CCRN', 'KIDS', 'LMAT', 'NAPA', 'SCVL', 'SHOO', 'SUPN']
+2021-07-07 15:30:17: MPL - Po prodejich otevrene 7 pozice: ['CCRN', 'KIDS', 'LMAT', 'NAPA', 'SCVL', 'SHOO', 'SUPN']
+2021-07-07 15:30:17: MPL - Pocet volnych pozic: 8/15
+2021-07-07 15:30:17: MPL - Tickery pro vstup: ['NTLA', 'CERE', 'TSP', 'BEAM', 'POWW', 'HCI', 'NTNX', 'ERII', 'CLDX', 'DV', 'COWN', 'AR', 'MTDR']
+2021-07-07 15:30:29: MPL - PermID 893036282, NTLA BUY DAY LMT 96.0, Submitted
+2021-07-07 15:30:29: MPL - PermID 893036283, NTLA SELL GTC STP 96.0, PreSubmitted
+2021-07-07 15:30:29: MPL - PermID 893036285, CERE BUY DAY LMT 635.0, Submitted
+2021-07-07 15:30:29: MPL - PermID 893036286, CERE SELL GTC STP 635.0, PreSubmitted
+2021-07-07 15:30:29: MPL - PermID 893036288, TSP BUY DAY LMT 227.0, Submitted
+2021-07-07 15:30:29: MPL - PermID 893036289, TSP SELL GTC STP 227.0, PreSubmitted
+2021-07-07 15:30:29: MPL - PermID 893036291, BEAM BUY DAY LMT 125.0, Submitted
+2021-07-07 15:30:30: MPL - PermID 893036292, BEAM SELL GTC STP 125.0, PreSubmitted
+2021-07-07 15:30:30: MPL - PermID 893036293, POWW BUY DAY LMT 1621.0, Submitted
+2021-07-07 15:30:30: MPL - PermID 893036294, POWW SELL GTC STP 1621.0, PreSubmitted
+2021-07-07 15:30:30: MPL - PermID 893036295, HCI BUY DAY LMT 141.0, Submitted
+2021-07-07 15:30:30: MPL - PermID 893036296, HCI SELL GTC STP 141.0, PreSubmitted
+2021-07-07 15:30:30: MPL - PermID 893036297, NTNX BUY DAY LMT 344.0, Submitted
+2021-07-07 15:30:30: MPL - PermID 893036298, NTNX SELL GTC STP 344.0, PreSubmitted
+2021-07-07 15:30:30: MPL - PermID 893036299, ERII BUY DAY LMT 613.0, Submitted
+2021-07-07 15:30:30: MPL - PermID 893036300, ERII SELL GTC STP 613.0, PreSubmitted
+2021-07-07 15:30:39: IDR - Nove signaly: ['PASG', 'BEAM', 'PCT', 'EDIT', 'LRN', 'ONTF', 'SLCA', 'REAL', 'NTLA', 'LBRT']
+2021-07-07 15:30:40: IDR - Ucet EUR - prideleny kapital (%): 194838.68 USD
+2021-07-07 15:30:42: IDR - Otevrene 0 pozice: []
+2021-07-07 15:30:42: IDR - Po prodejich otevrene 0 pozice: []
+2021-07-07 15:30:42: IDR - Pocet volnych pozic: 10/10
+2021-07-07 15:30:42: IDR - Tickery pro vstup: ['PCT', 'EDIT', 'LRN', 'ONTF', 'SLCA', 'REAL', 'LBRT']
+2021-07-07 15:30:52: IDR - PermID 893036301, PCT BUY DAY LMT 1103.0, Submitted
+2021-07-07 15:30:52: IDR - PermID 893036302, EDIT BUY DAY LMT 450.0, Submitted
+2021-07-07 15:30:52: IDR - PermID 893036303, LRN BUY DAY LMT 730.0, Submitted
+2021-07-07 15:30:52: IDR - PermID 893036304, ONTF BUY DAY LMT 617.0, Submitted
+2021-07-07 15:30:52: IDR - PermID 893036305, SLCA BUY DAY LMT 1815.0, Submitted
+2021-07-07 15:30:52: IDR - PermID 893036306, REAL BUY DAY LMT 1124.0, Submitted
+2021-07-07 15:30:53: IDR - PermID 893036307, LBRT BUY DAY LMT 1550.0, Submitted
+2021-07-07 15:30:53: AOS - Konec pripravy prikazu
+2021-07-07 21:58:03: MPL - Nove signaly: ['NTLA', 'CERE', 'TSP', 'BEAM', 'POWW', 'HCI', 'LMAT', 'NTNX', 'ERII', 'CLDX', 'DV', 'SCVL', 'COWN', 'AR', 'KIDS', 'MTDR']
+2021-07-07 21:58:03: MPL - Ucet EUR - prideleny kapital (%): 194108.86 USD
+2021-07-07 21:58:05: MPL - Otevrene 11 pozice: ['BEAM', 'CCRN', 'ERII', 'KIDS', 'LMAT', 'NAPA', 'NTNX', 'SCVL', 'SHOO', 'SUPN', 'TSP']
+2021-07-07 21:58:07: MPL - Test vystupu BEAM (False) - close:97.67(IB), PASL:92.06, MaxHigh:138.53
+2021-07-07 21:58:08: MPL - Test vystupu CCRN (True) - close:15.37(IB), PASL:15.54, MaxHigh:18.9
+2021-07-07 21:58:10: MPL - Test vystupu ERII (False) - close:20.39(IB), PASL:20.34, MaxHigh:23.69
+2021-07-07 21:58:11: MPL - Test vystupu KIDS (False) - close:61.57(IB), PASL:58.35, MaxHigh:68.0
+2021-07-07 21:58:12: MPL - Test vystupu LMAT (False) - close:59.95(IB), PASL:56.37, MaxHigh:64.5
+2021-07-07 21:58:13: MPL - Test vystupu NAPA (False) - close:21.24(IB), PASL:19.76, MaxHigh:24.55
+2021-07-07 21:58:15: MPL - Test vystupu NTNX (False) - close:37.41(IB), PASL:36.75, MaxHigh:40.71
+2021-07-07 21:58:16: MPL - Test vystupu SCVL (False) - close:65.81(IB), PASL:65.28, MaxHigh:79.81
+2021-07-07 21:58:17: MPL - Test vystupu SHOO (False) - close:41.74(IB), PASL:41.46, MaxHigh:45.87
+2021-07-07 21:58:18: MPL - Test vystupu SUPN (True) - close:29.05(IB), PASL:29.52, MaxHigh:34.29
+2021-07-07 21:58:19: MPL - Test vystupu TSP (False) - close:55.18(IB), PASL:49.55, MaxHigh:79.84
+2021-07-07 21:58:19: MPL - Vystupni signaly: ['CCRN', 'SUPN']
+2021-07-07 21:58:22: MPL - PermID 893038970, CCRN SELL DAY MKT 794.0 OCA:135900132, Filled
+2021-07-07 21:58:22: MPL - PermID 893038971, SUPN SELL DAY MKT 423.0 OCA:21730455, Filled
+2021-07-07 21:58:22: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-07-07 21:58:22: IDR - Nove signaly: ['PASG', 'BEAM', 'PCT', 'EDIT', 'LRN', 'ONTF', 'SLCA', 'REAL', 'NTLA', 'LBRT']
+2021-07-07 21:58:23: IDR - Ucet EUR - prideleny kapital (%): 194169.3 USD
+2021-07-07 21:58:24: IDR - Otevrene 1 pozice: ['REAL']
+2021-07-07 21:58:25: IDR - 
+2021-07-07 21:58:25: IDR - Vystupni signaly: ['REAL']
+2021-07-07 21:58:26: IDR - PermID 893039252, REAL SELL DAY MKT 1124.0 OCA:893036306, Filled
+2021-07-07 21:58:26: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-07-07 21:58:26: AOS - Konec pripravy prikazu
+2021-07-09 15:30:16: MPL - Nove signaly: ['NTLA', 'CERE', 'ATOS', 'RVLV', 'BKE', 'BEAM', 'TSP', 'POWW', 'CHS', 'DV', 'ESTE', 'CNS', 'APO', 'HCI', 'GMS', 'ANF']
+2021-07-09 15:30:17: MPL - Behem provadeni skriptu doslo k chybe : [WinError 1225] Vzd·len˝ poËÌtaË odmÌtl sÌùovÈ p¯ipojenÌ
+2021-07-09 15:30:18: AOS - Konec pripravy prikazu
+2021-07-09 21:58:03: MPL - Nove signaly: ['NTLA', 'CERE', 'ATOS', 'RVLV', 'BKE', 'BEAM', 'TSP', 'POWW', 'CHS', 'DV', 'ESTE', 'CNS', 'APO', 'HCI', 'GMS', 'ANF']
+2021-07-09 21:58:04: MPL - Behem provadeni skriptu doslo k chybe : [WinError 1225] Vzd·len˝ poËÌtaË odmÌtl sÌùovÈ p¯ipojenÌ
+2021-07-09 21:58:05: AOS - Konec pripravy prikazu
+2021-07-12 15:30:06: MPL - Nove signaly: ['ATOS', 'TSP', 'POWW', 'BEAM', 'SGH', 'GMS', 'SHEN', 'HCI', 'AXNX']
+2021-07-12 15:30:08: MPL - Ucet EUR - prideleny kapital (%): 194327.54 USD
+2021-07-12 15:30:10: MPL - Otevrene 9 pozice: ['CCRN', 'ERII', 'KIDS', 'LMAT', 'NAPA', 'NTNX', 'SCVL', 'SHOO', 'TSP']
+2021-07-12 15:30:11: MPL - Po prodejich otevrene 9 pozice: ['CCRN', 'ERII', 'KIDS', 'LMAT', 'NAPA', 'NTNX', 'SCVL', 'SHOO', 'TSP']
+2021-07-12 15:30:11: MPL - Pocet volnych pozic: 6/15
+2021-07-12 15:30:11: MPL - Tickery pro vstup: ['ATOS', 'POWW', 'BEAM', 'GMS', 'SHEN', 'HCI', 'AXNX']
+2021-07-12 15:30:20: MPL - PermID 1321991255, ATOS BUY DAY LMT 2804.0, Submitted
+2021-07-12 15:30:20: MPL - PermID 1321991256, ATOS SELL GTC STP 2804.0, PreSubmitted
+2021-07-12 15:30:21: MPL - PermID 1321991257, POWW BUY DAY LMT 1652.0, Submitted
+2021-07-12 15:30:21: MPL - PermID 1321991258, POWW SELL GTC STP 1652.0, PreSubmitted
+2021-07-12 15:30:21: MPL - PermID 1321991260, BEAM BUY DAY LMT 140.0, Submitted
+2021-07-12 15:30:21: MPL - PermID 1321991261, BEAM SELL GTC STP 140.0, PreSubmitted
+2021-07-12 15:30:21: MPL - PermID 0, GMS BUY DAY LMT 286.0, PendingSubmit
+2021-07-12 15:30:21: MPL - PermID 1321991264, GMS SELL GTC STP 286.0, PreSubmitted
+2021-07-12 15:30:21: MPL - PermID 1321991266, SHEN BUY DAY LMT 251.0, Submitted
+2021-07-12 15:30:21: MPL - PermID 1321991267, SHEN SELL GTC STP 251.0, PreSubmitted
+2021-07-12 15:30:21: MPL - PermID 0, HCI BUY DAY LMT 144.0, PendingSubmit
+2021-07-12 15:30:21: MPL - PermID 1321991269, HCI SELL GTC STP 144.0, PreSubmitted
+2021-07-12 15:30:30: IDR - Nove signaly: ['SAVA', 'BTX', 'SPCE', 'ALEC', 'PTON', 'FTCI', 'SGH', 'ALHC', 'GBOX']
+2021-07-12 15:30:31: IDR - Ucet EUR - prideleny kapital (%): 194289.14 USD
+2021-07-12 15:30:33: IDR - Otevrene 0 pozice: []
+2021-07-12 15:30:33: IDR - Po prodejich otevrene 0 pozice: []
+2021-07-12 15:30:33: IDR - Pocet volnych pozic: 10/10
+2021-07-12 15:30:33: IDR - Tickery pro vstup: ['SAVA', 'BTX', 'SPCE', 'ALEC', 'PTON', 'FTCI', 'ALHC', 'GBOX']
+2021-07-12 15:30:45: IDR - PermID 0, SAVA BUY DAY LMT 219.0, Cancelled
+2021-07-12 15:30:45: IDR - PermID 1321991270, BTX BUY DAY LMT 1774.0, Submitted
+2021-07-12 15:30:45: IDR - PermID 1321991271, SPCE BUY DAY LMT 446.0, Submitted
+2021-07-12 15:30:45: IDR - PermID 1321991272, ALEC BUY DAY LMT 610.0, Submitted
+2021-07-12 15:30:45: IDR - PermID 1321991273, PTON BUY DAY LMT 171.0, Submitted
+2021-07-12 15:30:45: IDR - PermID 1321991274, FTCI BUY DAY LMT 1855.0, Submitted
+2021-07-12 15:30:45: IDR - PermID 1321991275, ALHC BUY DAY LMT 940.0, Submitted
+2021-07-12 15:30:46: IDR - PermID 0, GBOX BUY DAY LMT 1901.0, PendingSubmit
+2021-07-12 15:30:46: AOS - Konec pripravy prikazu
+2021-07-12 21:58:03: MPL - Nove signaly: ['ATOS', 'TSP', 'POWW', 'BEAM', 'SGH', 'GMS', 'SHEN', 'HCI', 'AXNX']
+2021-07-12 21:58:03: MPL - Ucet EUR - prideleny kapital (%): 193909.68 USD
+2021-07-12 21:58:05: MPL - Otevrene 9 pozice: ['CCRN', 'ERII', 'KIDS', 'LMAT', 'NAPA', 'NTNX', 'SCVL', 'SHOO', 'TSP']
+2021-07-12 21:58:07: MPL - Test vystupu CCRN (True) - close:15.98(IB), PASL:13.25, MaxHigh:18.9
+2021-07-12 21:58:08: MPL - Test vystupu ERII (True) - close:21.52(IB), PASL:20.34, MaxHigh:23.69
+2021-07-12 21:58:09: MPL - Test vystupu KIDS (True) - close:62.17(IB), PASL:58.35, MaxHigh:68.0
+2021-07-12 21:58:10: MPL - Test vystupu LMAT (True) - close:60.53(IB), PASL:56.37, MaxHigh:64.5
+2021-07-12 21:58:11: MPL - Test vystupu NAPA (False) - close:20.93(IB), PASL:19.76, MaxHigh:24.55
+2021-07-12 21:58:12: MPL - Test vystupu NTNX (False) - close:37.03(IB), PASL:36.75, MaxHigh:40.71
+2021-07-12 21:58:13: MPL - Test vystupu SCVL (True) - close:70.29(IB), PASL:65.28, MaxHigh:79.81
+2021-07-12 21:58:14: MPL - Test vystupu SHOO (True) - close:42.5(IB), PASL:41.46, MaxHigh:45.87
+2021-07-12 21:58:15: MPL - Test vystupu TSP (False) - close:54.09(IB), PASL:49.55, MaxHigh:79.84
+2021-07-12 21:58:15: MPL - Vystupni signaly: ['CCRN', 'ERII', 'KIDS', 'LMAT', 'SCVL', 'SHOO']
+2021-07-12 21:58:24: MPL - PermID 1321992719, CCRN BUY DAY MKT 794.0 OCA:135900132, Filled
+2021-07-12 21:58:24: MPL - PermID 1321992720, ERII SELL DAY MKT 613.0 OCA:893036300, Filled
+2021-07-12 21:58:24: MPL - PermID 1321992721, KIDS SELL DAY MKT 213.0 OCA:957074484, Filled
+2021-07-12 21:58:24: MPL - PermID 1321992722, LMAT SELL DAY MKT 222.0 OCA:957074470, Filled
+2021-07-12 21:58:24: MPL - PermID 1321992723, SCVL SELL DAY MKT 188.0 OCA:957074480, Filled
+2021-07-12 21:58:24: MPL - PermID 1321992724, SHOO SELL DAY MKT 305.0 OCA:957074486, Filled
+2021-07-12 21:58:24: MPL - Rezim CLOSE (pouze ukonceni pozic)
+2021-07-12 21:58:24: IDR - Nove signaly: ['SAVA', 'BTX', 'SPCE', 'ALEC', 'PTON', 'FTCI', 'SGH', 'ALHC', 'GBOX']
+2021-07-12 21:58:25: IDR - Ucet EUR - prideleny kapital (%): 193876.74 USD
+2021-07-12 21:58:26: IDR - Otevrene 1 pozice: ['SPCE']
+2021-07-12 21:58:27: IDR - 
+2021-07-12 21:58:27: IDR - Vystupni signaly: ['SPCE']
+2021-07-12 21:58:28: IDR - PermID 1321992905, SPCE SELL DAY MKT 446.0 OCA:1321991271, Filled
+2021-07-12 21:58:28: IDR - Rezim CLOSE (pouze ukonceni pozic)
+2021-07-12 21:58:28: AOS - Konec pripravy prikazu

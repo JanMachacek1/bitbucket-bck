@@ -1,0 +1,63 @@
+//////////////////////////////////////////////
+/// Strategie Exoti V1
+//////////////////////////////////////////////
+
+// Norgate data functions
+#include_once "Formulas\Norgate Data\Norgate Data Functions.afl"
+
+// Initial strategy settings
+indexconst="$RUA"; // $SPX, $RUA
+//indexconst="$SPX"; // $SPX, $RUA
+accountValue = 25000;
+maxPositions = 5;
+
+// Amibroker settings
+SetTradeDelays(0, 0, 0, 0);
+SetOption ("AllowSameBarExit", True);
+SetOption( "HoldMinBars", 1 ); // Hold position overnight
+SetOption("InitialEquity", accountValue);
+SetOption("MaxOpenPositions", maxPositions);
+SetOption("AccountMargin", 50);
+SetPositionSize(10000, spsValue); // Fixed USD position 100k/5k=20k
+//SetPositionSize(5, spsPercentOfEquity);
+
+//Pomocné funkce Norgate dat potøebné pro ukonèení delistované akcie (Norgate Data).
+barsBeforeSecurityDelisted = (LastValue(ValueWhen(DateTime() == GetFnData("DelistingDate"), BarIndex(), 1))) - BarIndex();
+barsBeforeSecurityDelisted = IIf (IsEmpty(GetFnData("DelistingDate")),9999,barsBeforeSecurityDelisted);
+
+// TOP LOOSERS
+//score = (H - C) / H * 100; <-- puvodni logika, sileny performance, ale taky DD
+//score = 100 - ROC(C, 1);
+
+// TOP ALL
+//score = ROC(C, 1, True);
+score = abs(ROC(C, 1));
+
+// TOP GAINERS
+PositionScore = score;
+
+// Trade conditions
+Buy = NorgateOriginalCloseTimeSeries() > 1 // use NorgateOriginalCloseTimeSeries() for unadjusted closes
+	AND NorgateIndexConstituentTimeSeries(indexconst)
+	AND barsBeforeSecurityDelisted > 2
+	AND abs(ROC(C, 1)) > 15
+	//AND MA(V,10) > 500000;
+	AND V > 500000;
+	//AND ATR(10) > 0.5;
+
+Sell = 1;
+
+Buy = ExRem(Buy, Sell);
+Sell = ExRem(Sell, Buy);
+
+BuyPrice = C;
+SellPrice = O;
+
+// EXPLORER
+Filter=Buy;
+SetOption("NoDefaultColumns", True );
+AddTextColumn(Name() ,"Ticker", 1.2);
+AddColumn(DateTime(), "Date", formatDateTime);
+AddColumn(C, "Close", 1.2);
+AddColumn(abs(ROC(C,1)), "ROC", 1.2);
+SetSortColumns( -4 );

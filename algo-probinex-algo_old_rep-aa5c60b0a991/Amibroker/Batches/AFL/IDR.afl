@@ -1,0 +1,52 @@
+//////////////////////////////////////////////
+/// Intraday Reverse V1 - LONG
+//////////////////////////////////////////////
+
+// Norgate data functions
+#include_once "Formulas\Norgate Data\Norgate Data Functions.afl"
+
+// Initial strategy settings
+accountValue = 100000;
+maxPositions = 10;
+
+// Amibroker settings
+SetBacktestMode(backtestRegularRaw);
+SetTradeDelays(0, 0, 0, 0);
+//SetOption("AllowSameBarExit", False);
+SetOption("AllowSameBarExit", True);
+SetOption("InitialEquity", accountValue);
+SetOption("MaxOpenPositions", maxPositions);
+SetOption("AccountMargin", 50);
+SetPositionSize(20000, spsValue); // Fixed USD position 100k/5k=20k
+//SetPositionSize(10, spsPercentOfEquity);
+
+// Previous day ATR and ROC
+currentATR = ATR(5);
+currentROC = ROC(C, 1, False);
+
+// Rank by previous day ROC (biggest change rules)
+score = 100 - currentROC;
+
+// TOP GAINERS
+PositionScore = score;
+
+// Trade conditions
+Buy = C > 10
+	AND currentROC < -4
+	AND MA(V, 10) > 500000;
+
+Sell = 1;
+
+BuyPrice = O - currentATR;
+SellPrice = C;
+
+// EXPLORER
+Filter=Buy;
+SetOption("NoDefaultColumns", True );
+AddColumn(DateTime(), "ambDate", formatDateTime);
+AddTextColumn(Name() ,"Ticker", 1.2);
+AddColumn(C, "Close", 1.2);
+AddColumn(currentATR, "ATR");
+AddColumn(currentROC, "ROC");
+AddColumn(score, "Score");
+SetSortColumns( -6 );

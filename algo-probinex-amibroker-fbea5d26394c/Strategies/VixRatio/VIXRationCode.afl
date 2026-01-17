@@ -1,0 +1,18 @@
+SetOption("AccountMargin",50); 
+SetOption("Initialequity",10000);
+SetPositionSize(100,spsPercentOfEquity);
+SetOption("allowsamebarexit",True);
+
+VIX=Foreign("$VIX","C");
+VIX3M=Foreign("$VIX3M","C");
+
+volStructure=VIX/VIX3M;
+ratioTreshold = 1;
+
+Plot(volStructure,"termstructure",colorRed);
+Plot(ratioTreshold,"level1",colorBlue);
+
+Ticker=Name();
+
+Buy=(volStructure < ratioTreshold AND Ticker=="SPY") OR (volStructure > ratioTreshold AND Ticker=="TLT");
+Sell=(volStructure > ratioTreshold AND Ticker=="SPY") OR (volStructure < ratioTreshold AND Ticker=="TLT");

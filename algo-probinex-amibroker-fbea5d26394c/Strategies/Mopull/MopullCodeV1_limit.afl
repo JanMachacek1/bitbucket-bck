@@ -1,0 +1,195 @@
+// Mopull Limit (MPL)
+
+/* 
+Funkce Norgate data, pokud používáte jidá data, je potøeba øádek zakomentovat.
+Symboly pro indexu v ramci Norgate Dat: Russell1000 $RUI, Russell2000 $RUT, Russell3000 $RUA, Russell MidCap $RMC, Russell MicroCap $RUMIC
+S&P100 $OEX, S&P500 $SPX, S&P MidCap 400 $MID, S&P SmallCap600 $SML, S&P1500 $SP1500, DowJonesIndustrialAverage $DJI, NASDAQ100 $NDX
+*/
+#include_once "Formulas\Norgate Data\Norgate Data Functions.afl" 
+
+//////////////////////////////////////////////
+/// Nastavení strategie
+//////////////////////////////////////////////
+
+nMaxPos = 20;//Maximální poèet souèasnì oteøených pozic.
+initialCapital = 100000; //Startovací kapitál úètu.
+alokaceNaPoziciPrc = 10; //Procentuální alokace kapitálu na pozici.
+nasobekATR = 0.75; //ATR násobek pro limitní pøíkazy od pøedcházející CLOSE ceny.
+index_string1 ="$RUA"; //Index pro filtr kontextu.
+margin = 50; //Nastavení marginu: 100 bez marginu, 50 pro bìžný margin u IB.
+
+dnuProBreakout = 500; //Poèet dnu za kterou hledáme max. hodnotu pro breakout.
+dnuOdBreakoutu = 10; //Max. poèet dnù od breakoutu, kde ještì hledáme vstup.
+
+//////////////////////////////////////////////
+/// Nastavení Amibrokeru
+//////////////////////////////////////////////
+
+//SetPositionSize(alokaceNaPoziciPrc, spsPercentOfEquity);
+SetPositionSize(10000, spsValue);
+SetOption("InitialEquity", initialCapital);
+SetOption("AllowSameBarExit", True);
+SetOption("ActivateStopsImmediately", False);
+SetOption("AllowPositionShrinking", False);
+SetOption("FuturesMode",False);
+SetOption("AccountMargin", margin);
+SetOption("maxopenpositions", nMaxPos);
+SetTradeDelays(0,0,0,0);
+
+//Pomocné funkce Norgate dat potøebné pro ukonèení delistované akcie (Norgate Data).
+barsBeforeSecurityDelisted = (LastValue(ValueWhen(DateTime() == GetFnData("DelistingDate"), BarIndex(), 1))) - BarIndex();
+barsBeforeSecurityDelisted = IIf (IsEmpty(GetFnData("DelistingDate")),9999,barsBeforeSecurityDelisted);
+
+//////////////////////////////////////////////
+/// Filtr kontextu - obchodujeme jen pokud je index nad svým klouzavým prùmìrem 
+//////////////////////////////////////////////
+
+indexOK = Foreign(index_string1,"C")> MA(Foreign(index_string1,"C"),100);
+
+//////////////////////////////////////////////
+/// Definice breakoutu
+//////////////////////////////////////////////
+
+Breakout = 		H > Ref(HHV(H,dnuProBreakout),-1) //Aktualní high je vyšší, než pøedchozí nejvyšší hodnota za definovaný poèet dnù.
+				AND V>2*Ref(MA(V,10),-1)  //Aktuální volume je vyšší, než prùmìr za pøedchozích 10 úseèek.
+				AND C>O; //Úseèka je rostoucí.
+MaxHigh = HHV(H,BarsSince(Breakout)+1); //Výpoèet nejvyšší ceny od úseèky s breakoutem.
+ATRpullback = (MaxHigh - C) / ATR(5); //Výpoèet ATR Pullbacku.
+
+//////////////////////////////////////////////
+/// Logika vstupního a výstupního signálu:
+//////////////////////////////////////////////
+
+buy1= 	MA(V,20) > 100000 // Prùmìrné volume na úseèce je vyšší, než 100 000 shares.
+		AND BarsSince(Breakout) < dnuOdBreakoutu //Breakout nastal posledních X dnù. 
+		AND ATRpullback>2 //ATRPullback je vyšší než 2.
+		AND C<MA(C,5) //Trh uzavírá pod klouzavým prùmìrem 5 z uzavíracích cen.
+		AND C>MA(C,200) //Trh je v uptrendu - uzavírá nad dlouhodobým prùmìrem MA 200.
+		AND ROC(C,20)>2 //Za posledních 20 dnù trh povyrostl alespoò o 2 procenta.
+		AND indexOK //Filtr kontextu je OK.
+		AND NorgateIndexConstituentTimeSeries(index_string1) //Akcie patøí historicky do indexu (VYZADUJE NORGATE DATA)
+		AND barsBeforeSecurityDelisted>2 //Nekonèí obchodování akcie (VYZADUJE NORGATE DATA)
+		AND NorgateOriginalCloseTimeSeries()>5; //Cena v dobì obchodování byla pøes 5 dolarù (Norgate Data).
+
+limitprice = Ref(C,-1)-nasobekATR*Ref(ATR(5),-1); //Limitní cena - vèerejší close mínus definovaný násobek ATR.
+exitSignal = C>Ref(HHV(C,3),-1); //Definování výstupu. 
+
+Buy=				Ref(buy1,-1) ; //Aktivujeme nákupní pøíkaz, pokud byl na vèerejší úseèce  nákupní signál.
+BuyPrice=			Min(O,limitprice ); //Simulujeme limitní cenu, v tento moment ještì nevíme, jestli jsme byli vyplnìni.
+
+LimitBuy = Buy AND Low<limitprice; //Hrubá simulace limitního vstupu (nebere v potaz denního omezení poètu otevíraných pozic).
+LimitBuy = ExRem(LimitBuy,exitSignal); //Vyhodíme všechny pøebyteèné vstupní signály - pracujeme jen s prvním.
+stopLoss = ValueWhen(LimitBuy,BuyPrice) - (MaxHigh - ValueWhen(LimitBuy,BuyPrice))/3; //Výpoèet stop-loss na úrovni 1/3 pohybu od MaxHigh po breakoutu.
+
+Sell=				exitSignal	//Uzavøení na výstupním signálu 					
+					OR C<stopLoss //Nebo pokud je C nižší než stop-loss. V mizivém poètu pøípadù je SL poèítán od prvního teoreticky vyplnìného signálu.
+					OR barsBeforeSecurityDelisted<=2; //Nebo bude-li akcie delistována (Norgate data).
+SellPrice = C; //Vystupuje EOD na close cenì.
+
+ApplyStop( stopTypeLoss, stopModePercent, 10, ExitAtStop = 1, volatile = False, ReEntryDelay = 0, ValidFrom = 0); //Základní 10% stop-loss.
+
+//////////////////////////////////////////////
+/// Výpoèet Ranku podle kterého jsou signály srovnány.
+//////////////////////////////////////////////
+
+positionScore=		1000 + Ref(ROC(C,20),-1) ; //Rank - sledujeme vèerejší hodnotu, protože vstupujeme další den limitním pøíkazem.
+
+//////////////////////////////////////////////
+/// Zobrazování promìnných v grafu - lze volnì upravovat.
+//////////////////////////////////////////////
+
+Plot(Breakout,"Breakout",colorWhite,styleThick);
+Plot(BarsSince(Breakout) < dnuodBreakoutu,"Breakoutì",colorGreen,styleThick);
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/// CBT je pro toto workflow nezbytný. Sledujeme, které pozice byly vyplnìny v rámci max. možného poètu otevøených pozic daný den
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+SetBacktestMode(backtestRegularRaw);
+SetOption("usecustombacktestproc", True);
+
+if( Status("action") == actionPortfolio )
+{
+	bo = GetBacktesterObject();
+	bo.PreProcess();
+	dn = DateNum();
+	for( i = 0; i < BarCount; i++ ) //Smyèka procházející jednotlivé dny historie.  
+	{
+		Pozic = 0; //Na zaèátku každého dne vynulujeme poèítadlo.
+		for( openpos = bo.GetFirstOpenPos(); openpos; openpos = bo.GetNextOpenPos() ) 
+		{
+		++Pozic; //Projdeme všechny otevøené pozice a s každou zvýšíme poèitadlo.
+		}
+		for( sig = bo.GetFirstSignal( i ); sig; sig = bo.GetNextSignal( i ) ) //Projdeme všechny signály k otevøení (seøazené podle PositionScore).
+		{
+			CurEquity = bo.Equity ; 
+			
+			if (sig.IsEntry()) //Zajímají nás vstupní signály.
+			{
+				if (bo.FindOpenPos(sig.Symbol)) //Je už pozice ve stejném trhu otevøena?
+				{	
+					sig.Price = -1;//Signál vymazažeme.
+					_TRACE(WriteVal(dn[i],8.0,False)+": Signál pøeskoèen - pozice je již otevøena: " +sig.Symbol); //A vložíme zprávu do logu.				}
+				}
+				else
+				{
+					if (Pozic<nMaxPos AND sig.Price<bo.Equity * (alokaceNaPoziciPrc/100)) //Máme volné místo pro pozici a dostateèný kapitál pro danou akcii?
+					{
+						++Pozic; //Zvýšíme poèet otevøených pozic bez ohledu na to, jestli signál bude vyplnìn èi nikoliv.
+						fsmer="";
+						SetForeign(sig.Symbol); //Naèteme cenu právì otevíraného symbolu.
+							pHigh = H;
+							pLow = L;
+						RestorePriceArrays();
+						if (sig.IsLong()) //Logika testování vyplnìní limitní pozice pro longy.
+							{
+							fLimit = pLow[i] < sig.Price; //Hodnota True bude v pøípadì, že low vstupní úseèky bylo níže než limitní cena (pøíkaz by byl vyplnìn).
+							fsmer = "long";
+							}
+						else //Logika testování vyplnìní limitní pozice pro shorty.
+							{
+							fLimit = pHigh[i] > sig.Price; //Hodnota True bude v pøípadì, že highvstupní úseèky bylo vyše než limitní cena (pøíkaz by byl vyplnìn).
+							fsmer = "short";
+							}
+						if (NOT fLimit) //Pokud pøíkaz nebyl vyplnìn....
+							{
+							sig.Price = -1; //Tak jej smažeme (ale už jej máme zapoèítaný do celkového limitu max. možných otevíraných pozic).
+							_TRACE(WriteVal(dn[i],8.0,False)+": Limitní pøíkaz nevyplnìn: " +sig.Symbol+" Slotù = "+Pozic + " Vstupní cena = "+ sig.Price + " Low = " + pLow[i]+ " PosScore = " + sig.PosScore + " SMer = " + fsmer);
+							}
+					}
+					else //Pokud už nemáme místo na nové signály nebo akcie byla pøíliš drahá.
+					{
+						if (sig.Price>bo.Equity * (alokaceNaPoziciPrc/100)) //Pokud byla akcie pøíliš drahá tak zapíšeme do logu.
+						{
+						_TRACE(WriteVal(dn[i],8.0,False)+": Signál zrušen, není kapitál: " +sig.Symbol+" Slotù = "+Pozic+ " Vstupní cena = "+ sig.Price + " Low = " + pLow[i]+ " PosScore = " + sig.PosScore+ " Equity = " + bo.Equity);
+						}
+						else //Zapíšeme do logu pokud byl signál zrušen z dùvodu absence volného slotu.
+						{
+						_TRACE(WriteVal(dn[i],8.0,False)+": Signál zrušen, není volné místo: " +sig.Symbol+" Slotù = "+Pozic+ " Vstupní cena = "+ sig.Price + " Low = " + pLow[i]+ " PosScore = " + sig.PosScore+ " SMer = " + fsmer);
+						}
+					
+					sig.Price = -1; //A signál zrušíme.
+					}
+				}
+			}
+		}
+		bo.ProcessTradeSignals( i );
+	}
+	bo.PostProcess();
+	//AddToComposite( bo.EquityArray,	"~~~MOPULL_limit", "X",atcFlagDeleteValues | atcFlagEnableInPortfolio );
+}
+
+//////////////////////////////////////////////
+/// Kód pro explorer
+//////////////////////////////////////////////
+
+Filter = buy1;
+
+AddTextColumn(FullName(),"Full Name",1.2);
+AddColumn(C,"Close",1.2);
+AddColumn(ATR(5),"ATR(5)",1.2);
+AddColumn(buy1,"buy1",1.2);
+AddColumn(ATRpullback,"Pullback",1.2);
+AddColumn(C-nasobekATR*ATR(5),"Limitní cena",1.2);
+AddColumn(ROC(C,20),"ROC(C,20)",1.2);
+SetSortColumns( -9 );
